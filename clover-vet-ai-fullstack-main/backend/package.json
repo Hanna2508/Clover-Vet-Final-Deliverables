@@ -1,0 +1,33 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "buat-pengguna": "node src/db/buatPengguna.js",
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "tes:integrasi": "node --test src/integrasi/api.integrasi.js",
+    "cek:integrasi": "node scripts/cek-integrasi.js",
+    "seed-harga": "node scripts/seedHargaLayanan.js",
+    "uji:chat": "node scripts/ujiChat.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1188.0",
+    "bcryptjs": "^3.0.3",
+    "clover-vet-ai": "file:..",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  }
+}

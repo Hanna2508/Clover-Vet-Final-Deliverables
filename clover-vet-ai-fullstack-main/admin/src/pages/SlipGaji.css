@@ -1,0 +1,91 @@
+.slip-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 820px;
+}
+
+.slip-atas {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.slip-atas h2 {
+    font-size: 22px;
+    margin: 2px 0 4px;
+}
+
+.slip-atas p {
+    font-size: 14px;
+}
+
+.slip-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.slip-bagian {
+    background: var(--color-bg);
+    border-radius: 8px;
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.slip-bagian h3 {
+    font-size: 15px;
+    margin-bottom: 2px;
+}
+
+.slip-bagian div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.slip-subtotal {
+    border-top: 1px solid var(--color-border);
+    padding-top: 8px;
+    margin-top: auto;
+}
+
+.slip-bersih {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--color-footer-bg);
+    border-radius: 8px;
+    padding: 14px 16px;
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.slip-bersih strong {
+    font-size: 22px;
+}
+
+.slip-catatan {
+    font-size: 14px;
+}
+
+.slip-status {
+    font-style: italic;
+}
+
+.slip-kosong {
+    text-align: center;
+    padding: 40px 20px;
+    color: #9a9a9a;
+}
+
+@media (max-width: 700px) {
+    .slip-grid {
+        grid-template-columns: 1fr;
+    }
+}

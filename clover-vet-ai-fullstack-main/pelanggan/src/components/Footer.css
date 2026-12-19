@@ -1,0 +1,89 @@
+.footer {
+    background: var(--color-footer-bg);
+    padding: 48px 0 24px;
+    font-size: 14px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+    gap: 32px;
+}
+
+.footer h4 {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+.footer ul li {
+    margin-bottom: 8px;
+}
+
+.footer a:hover {
+    color: var(--color-primary);
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.footer-brand-icon {
+    width: 56px;
+    height: 56px;
+    color: var(--color-primary);
+    flex-shrink: 0;
+}
+
+.footer-logo {
+    font-size: var(--fs-logo);
+    line-height: 1.1;
+}
+
+.footer-sub {
+    font-size: 12px;
+    color: var(--color-primary);
+}
+
+.footer-description {
+    max-width: 320px;
+    line-height: 1.55;
+}
+
+.footer-kontak li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.footer-kontak svg {
+    width: 18px;
+    height: 18px;
+    color: var(--color-primary);
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 32px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}

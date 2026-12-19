@@ -1,0 +1,731 @@
+{
+  "business": "Clover Vet Pamulang",
+  "currency": "IDR",
+  "last_reviewed": "2026-11-23",
+  "data_usage": {
+    "website_priority": "Gunakan harga pada website sebagai harga utama jika tersedia.",
+    "catalog_fallback": "Gunakan katalog hanya untuk layanan atau rincian yang belum tercantum di website.",
+    "other_animals": "Gunakan label spesies 'lainnya' untuk hewan selain kucing dan anjing hanya pada layanan yang memang bersifat umum. Jangan menganggap layanan khusus kucing/anjing otomatis tersedia untuk spesies lain.",
+    "chatbot_rule": "Jika harga tidak tersedia, terdapat konflik sumber, atau layanan memerlukan penilaian dokter, jangan menebak. Sampaikan bahwa pemilik perlu mengonfirmasi ke admin Clover Vet.",
+    "price_note": "Harga dalam rupiah dan dapat berubah sewaktu-waktu. Biaya obat atau tindakan tambahan dapat menyesuaikan kondisi hewan."
+  },
+  "services": [
+    {
+      "category": "konsultasi_dan_pemeriksaan",
+      "name": "Konsultasi dan pemeriksaan dokter",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price": 55000,
+      "price_unit": "per kunjungan",
+      "website_regular_price": 110000,
+      "promotion": {
+        "discount_percent": 50,
+        "price": 55000,
+        "condition": "Diskon jasa dokter berlaku selama 3 bulan pertama sesuai ketentuan promo website."
+      },
+      "description": "Pemeriksaan langsung dan konsultasi dengan dokter hewan.",
+      "source_priority": "website"
+    },
+    {
+      "category": "konsultasi_dan_pemeriksaan",
+      "name": "Jasa dokter kontrol",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price": 70000,
+      "price_unit": "per kunjungan",
+      "description": "Biaya jasa dokter untuk kontrol.",
+      "source_priority": "website"
+    },
+    {
+      "category": "vaksinasi",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "name": "Felocell 3 (Vaksin F3)",
+          "price": 235000
+        },
+        {
+          "name": "Felocell 4 (Vaksin F4)",
+          "price": 265000
+        },
+        {
+          "name": "Vaksin Rabies",
+          "price": 125000
+        },
+        {
+          "name": "Felocell 3 + Rabies",
+          "price": 335000
+        },
+        {
+          "name": "Felocell 4 + Rabies",
+          "price": 365000
+        }
+      ],
+      "price_unit": "per vaksinasi",
+      "source_priority": "website"
+    },
+    {
+      "category": "vaksinasi",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Vanguard 5L",
+          "price": 325000
+        },
+        {
+          "name": "Vanguard 5L4CV",
+          "price": 395000
+        },
+        {
+          "name": "Vaksin Rabies",
+          "price": 125000
+        },
+        {
+          "name": "Vanguard 5L + Rabies",
+          "price": 425000
+        },
+        {
+          "name": "Vanguard 5L4CV + Rabies",
+          "price": 495000
+        }
+      ],
+      "price_unit": "per vaksinasi",
+      "source_priority": "website"
+    },
+    {
+      "category": "sterilisasi",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "name": "Steril kucing jantan",
+          "regular_price": 600000,
+          "promo_price": 210000,
+          "discount_percent": 65
+        },
+        {
+          "name": "Steril kucing betina",
+          "regular_price": 900000,
+          "promo_price": 315000,
+          "discount_percent": 65
+        }
+      ],
+      "promotion_condition": "Promo website untuk 20 pendaftar pertama dan berakhir setelah kuota terpenuhi. Syarat dan ketentuan berlaku; konfirmasi ke admin.",
+      "source_priority": "website"
+    },
+    {
+      "category": "sterilisasi",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Steril anjing jantan small breed (<5 kg)",
+          "regular_price": 950000,
+          "promo_price": 570000,
+          "discount_percent": 40
+        },
+        {
+          "name": "Steril anjing betina small breed (<5 kg)",
+          "regular_price": 1500000,
+          "promo_price": 900000,
+          "discount_percent": 40
+        },
+        {
+          "name": "Steril anjing jantan medium breed (5–12 kg)",
+          "regular_price": 1350000,
+          "promo_price": 810000,
+          "discount_percent": 40
+        },
+        {
+          "name": "Steril anjing betina medium breed (5–12 kg)",
+          "regular_price": 2000000,
+          "promo_price": 1200000,
+          "discount_percent": 40
+        },
+        {
+          "name": "Steril anjing jantan large breed (>12 kg)",
+          "regular_price": 1950000,
+          "promo_price": 1170000,
+          "discount_percent": 40
+        },
+        {
+          "name": "Steril anjing betina large breed (>12 kg)",
+          "regular_price": null,
+          "promo_price": null,
+          "status": "harga_tidak_dicantumkan",
+          "notes": "Harga steril anjing betina large breed tidak tercantum pada website maupun katalog yang tersedia. Arahkan pemilik untuk menghubungi admin."
+        }
+      ],
+      "promotion_condition": "Promo website untuk 20 pendaftar pertama dan berakhir setelah kuota terpenuhi. Syarat dan ketentuan berlaku; konfirmasi ke admin.",
+      "source_priority": "website",
+      "notes": "Website mencantumkan kategori medium 5–12 kg dan large >12 kg. Harga steril anjing betina large breed belum tersedia; arahkan ke admin."
+    },
+    {
+      "category": "grooming",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "name": "Grooming kucing sehat",
+          "price": 55000
+        },
+        {
+          "name": "Grooming kucing kutu",
+          "price": 75000
+        },
+        {
+          "name": "Grooming kucing jamur",
+          "price": 75000
+        },
+        {
+          "name": "Grooming kucing kombinasi",
+          "price": 90000
+        }
+      ],
+      "price_unit": "per grooming",
+      "benefit": "Gratis vitamin untuk pasien grooming.",
+      "source_priority": "website"
+    },
+    {
+      "category": "grooming",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Grooming anjing sehat small breed (<5 kg)",
+          "price": 80000
+        },
+        {
+          "name": "Grooming anjing kutu small breed (<5 kg)",
+          "price": 95000
+        },
+        {
+          "name": "Grooming anjing jamur small breed (<5 kg)",
+          "price": 95000
+        },
+        {
+          "name": "Grooming anjing kombinasi small breed (<5 kg)",
+          "price": 110000
+        },
+        {
+          "name": "Grooming anjing sehat medium breed (5–10 kg)",
+          "price": 150000
+        },
+        {
+          "name": "Grooming anjing kutu medium breed (5–10 kg)",
+          "price": 175000
+        },
+        {
+          "name": "Grooming anjing jamur medium breed (5–10 kg)",
+          "price": 175000
+        },
+        {
+          "name": "Grooming anjing kombinasi medium breed (5–10 kg)",
+          "price": 200000
+        }
+      ],
+      "price_unit": "per grooming",
+      "benefit": "Gratis vitamin untuk pasien grooming.",
+      "source_priority": "website"
+    },
+    {
+      "category": "pet_hotel",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "name": "Pet hotel kucing termasuk dry food",
+          "price": 65000
+        },
+        {
+          "name": "Pet hotel kucing membawa pakan sendiri",
+          "price": 55000
+        }
+      ],
+      "notes": "Tanyakan ketersediaan kandang dan ketentuan menginap kepada admin.",
+      "source_priority": "website"
+    },
+    {
+      "category": "pet_hotel",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "name": "Pet hotel anjing small breed",
+          "price": 95000
+        },
+        {
+          "name": "Pet hotel anjing medium breed",
+          "price": 135000
+        },
+        {
+          "name": "Pet hotel anjing large breed",
+          "price": 175000
+        }
+      ],
+      "notes": "Tanyakan ketersediaan kandang dan ketentuan menginap kepada admin.",
+      "source_priority": "website"
+    },
+    {
+      "category": "home_visit",
+      "name": "Biaya kunjungan dokter ke rumah",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price_unit": "per kunjungan berdasarkan jarak dari klinik",
+      "items": [
+        {
+          "distance": "<3 km",
+          "price": 50000
+        },
+        {
+          "distance": "3–5 km",
+          "price": 100000
+        },
+        {
+          "distance": "5–10 km",
+          "price": 150000
+        },
+        {
+          "distance": "10–15 km",
+          "price": 200000
+        },
+        {
+          "distance": "15–20 km",
+          "price": 250000
+        },
+        {
+          "distance": "20–25 km",
+          "price": 300000
+        },
+        {
+          "distance": "25–30 km",
+          "price": 350000
+        }
+      ],
+      "notes": "Biaya pemeriksaan dan obat ditanyakan terpisah kepada admin.",
+      "source_priority": "website"
+    },
+    {
+      "category": "antar_jemput",
+      "name": "Antar-jemput hewan",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "distance": "<3 km",
+          "price": 0,
+          "price_label": "Gratis"
+        },
+        {
+          "distance": ">3 km",
+          "price_per_km": 15000,
+          "price_label": "Tambahan Rp15.000 per km"
+        }
+      ],
+      "notes": "Hewan dijemput dan diantar kembali oleh tim klinik. Konfirmasi detail jarak dan biaya kepada admin.",
+      "source_priority": "website"
+    },
+    {
+      "category": "tindakan_poli",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "name": "Tindakan Infus IV",
+          "price": null,
+          "price_as_printed": "Rp150.0000",
+          "status": "perlu_konfirmasi"
+        },
+        {
+          "name": "Tindakan Infus SC",
+          "price": 50000
+        },
+        {
+          "name": "Infus tambahan per botol",
+          "price": 35000
+        },
+        {
+          "name": "Nebulizer per sesi (15 menit)",
+          "price": 100000
+        },
+        {
+          "name": "Oksigenasi per sesi (15 menit)",
+          "price": 120000
+        }
+      ],
+      "notes": "Jenis tindakan dan kecocokannya ditentukan dokter setelah pemeriksaan.",
+      "source_priority": "katalog"
+    },
+    {
+      "category": "laboratorium",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "name": "Pemeriksaan lab telinga",
+          "price": 75000
+        },
+        {
+          "name": "Pemeriksaan lab kulit",
+          "price": 25000
+        },
+        {
+          "name": "Pemeriksaan ulas darah",
+          "price": 125000
+        },
+        {
+          "name": "Pemeriksaan pewarnaan sampel (sitologi)",
+          "price": 125000
+        },
+        {
+          "name": "Pemeriksaan lab urine",
+          "price": 100000
+        },
+        {
+          "name": "Test Kit CPV",
+          "price": 300000
+        },
+        {
+          "name": "Test Kit Tri combo",
+          "price": 375000
+        },
+        {
+          "name": "Test Kit FPV",
+          "price": 295000
+        },
+        {
+          "name": "Test Kit Toxo",
+          "price": 300000
+        },
+        {
+          "name": "Hematologi darah",
+          "price": 275000
+        },
+        {
+          "name": "Kimia darah",
+          "price": 700000
+        },
+        {
+          "name": "Cek darah lengkap",
+          "price": 850000
+        },
+        {
+          "name": "USG",
+          "price": 300000
+        },
+        {
+          "name": "Gula darah",
+          "price": 100000
+        },
+        {
+          "name": "X-ray 2 view",
+          "price": 500000
+        },
+        {
+          "name": "X-ray 4 view",
+          "price": 1000000
+        }
+      ],
+      "source_priority": "katalog",
+      "notes": "Katalog tidak merinci semua tes berdasarkan spesies. Pastikan ketersediaan dan kecocokan pemeriksaan kepada dokter/admin."
+    },
+    {
+      "category": "tindakan_bedah",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "name": "Steril kucing betina (harga katalog normal)",
+          "price": 900000
+        },
+        {
+          "name": "Steril kucing jantan (harga katalog normal)",
+          "price": 600000
+        },
+        {
+          "name": "Enukleasi kucing",
+          "price": 1000000
+        },
+        {
+          "name": "Kateter urin kucing",
+          "price": 450000
+        }
+      ],
+      "source_priority": "katalog",
+      "notes": "Untuk harga steril yang sedang berlaku, prioritaskan harga promo website jika kuota promo masih tersedia."
+    },
+    {
+      "category": "tindakan_bedah",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Steril anjing jantan <5 kg (harga katalog normal)",
+          "price": 950000
+        },
+        {
+          "name": "Steril anjing betina <5 kg (harga katalog normal)",
+          "price": 1500000
+        },
+        {
+          "name": "Steril anjing jantan 5–10 kg (harga katalog normal)",
+          "price": 1350000
+        },
+        {
+          "name": "Steril anjing betina 5–10 kg (harga katalog normal)",
+          "price": 2000000
+        },
+        {
+          "name": "Enukleasi anjing <5 kg",
+          "price": 1500000
+        },
+        {
+          "name": "Pembersihan luka",
+          "price": 100000
+        },
+        {
+          "name": "Jahit luka",
+          "price": 350000
+        }
+      ],
+      "source_priority": "katalog",
+      "notes": "Untuk harga steril yang sedang berlaku, prioritaskan harga promo website jika kuota promo masih tersedia."
+    },
+    {
+      "category": "rawat_inap",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "name": "Rawat inap kucing non-infeksius",
+          "price": 65000
+        },
+        {
+          "name": "Rawat inap kucing infeksius",
+          "price": 95000
+        },
+        {
+          "name": "Rawat inap kucing observasi",
+          "price": 65000
+        }
+      ],
+      "source_priority": "katalog",
+      "notes": "Tarif per malam. Konfirmasi ketersediaan kandang dan ketentuan rawat inap kepada admin."
+    },
+    {
+      "category": "rawat_inap",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "name": "Rawat inap anjing non-infeksius",
+          "price": 95000
+        },
+        {
+          "name": "Rawat inap anjing infeksius",
+          "price": 100000
+        },
+        {
+          "name": "Rawat inap anjing observasi",
+          "price": 60000
+        }
+      ],
+      "source_priority": "katalog",
+      "notes": "Tarif per malam. Konfirmasi ketersediaan kandang dan ketentuan rawat inap kepada admin."
+    },
+    {
+      "category": "grooming_tambahan",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Gosok gigi",
+          "price": 20000
+        },
+        {
+          "name": "Lion Cut",
+          "price": 95000
+        },
+        {
+          "name": "Cukur gimbal",
+          "price": 55000
+        },
+        {
+          "name": "Cukur rapih",
+          "price": 88000
+        }
+      ],
+      "source_priority": "katalog"
+    },
+    {
+      "category": "pemasangan_urin_kateter",
+      "name": "Jasa pemasangan urin kateter",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "name": "Jasa pemasangan urin kateter kucing",
+          "price": 450000
+        }
+      ],
+      "price_unit": "per tindakan",
+      "source_priority": "katalog",
+      "notes": "Biaya jasa pemasangan. Dibedakan dari harga barang kateter."
+    },
+    {
+      "category": "pemasangan_urin_kateter",
+      "name": "Jasa pemasangan urin kateter",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Jasa pemasangan urin kateter anjing",
+          "price": 650000
+        }
+      ],
+      "price_unit": "per tindakan",
+      "source_priority": "katalog",
+      "notes": "Biaya jasa pemasangan pada bagian tindakan poli. Dibedakan dari harga barang kateter."
+    },
+    {
+      "category": "barang_kateter_urin",
+      "name": "Kateter urin (barang)",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "name": "Kateter urin kucing (barang)",
+          "price": 450000
+        }
+      ],
+      "price_unit": "per barang",
+      "source_priority": "katalog",
+      "notes": "Harga barang kateter pada bagian tindakan bedah. Tidak termasuk jasa pemasangan."
+    },
+    {
+      "category": "barang_kateter_urin",
+      "name": "Kateter urin (barang)",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "name": "Kateter urin anjing (barang)",
+          "price": 700000
+        }
+      ],
+      "price_unit": "per barang",
+      "source_priority": "katalog",
+      "notes": "Harga barang kateter pada bagian tindakan bedah. Tidak termasuk jasa pemasangan."
+    }
+  ],
+  "source_conflicts_and_review": [
+    {
+      "topic": "Pet hotel",
+      "decision": "Gunakan harga website sebagai harga utama.",
+      "website": "Kucing Rp65.000 dengan dry food atau Rp55.000 membawa pakan sendiri; anjing small Rp95.000, medium Rp135.000, large Rp175.000 per malam.",
+      "catalog": "Kucing pakan klinik Rp55.000 atau pakan sendiri Rp39.000; anjing small Rp66.000, medium Rp88.000, large Rp100.000.",
+      "action": "Harga katalog jangan dipakai chatbot sebagai harga aktif selama website menjadi acuan."
+    },
+    {
+      "topic": "Konsultasi dokter",
+      "decision": "Gunakan harga website Rp55.000 sebagai harga yang ditampilkan, dengan catatan promo.",
+      "website": "Harga normal Rp110.000, menjadi Rp55.000 selama 3 bulan pertama sesuai promo.",
+      "catalog": "Rp55.000.",
+      "action": "Admin perlu memastikan masa promo masih berlaku."
+    },
+    {
+      "topic": "Steril anjing medium",
+      "decision": "Gunakan rentang website 5–12 kg untuk harga promo.",
+      "website": "Kategori medium breed 5–12 kg.",
+      "catalog": "Kategori medium breed 5–10 kg.",
+      "action": "Jangan campur batas berat dari katalog dengan harga website."
+    },
+    {
+      "topic": "Tindakan Infus IV",
+      "decision": "Belum ditetapkan.",
+      "details": "Katalog tertulis 'Rp150.0000', kemungkinan salah ketik.",
+      "action": "Konfirmasi apakah harga yang benar Rp150.000."
+    },
+    {
+      "topic": "Kateter urin anjing",
+      "decision": "Belum ditetapkan.",
+      "details": "Katalog mencantumkan Rp650.000 pada bagian tindakan poli dan Rp700.000 pada bagian tindakan bedah.",
+      "action": "Konfirmasi nama tindakan dan tarif yang benar."
+    },
+    {
+      "topic": "Baris tidak terbaca pada katalog",
+      "decision": "Tidak dimasukkan.",
+      "details": "Beberapa baris pada halaman rawat inap dan pet hotel hanya berisi tanda '===' atau '=' tanpa nama layanan yang jelas."
+    }
+  ],
+  "services_without_public_price": [
+    {
+      "name": "Operasi umum",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price": null,
+      "response_guidance": "Biaya operasi bergantung pada jenis tindakan dan kondisi hewan. Arahkan pemilik untuk konsultasi dengan dokter/admin."
+    },
+    {
+      "name": "Dokter ke rumah",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price": null,
+      "response_guidance": "Biaya kunjungan tersedia berdasarkan jarak pada layanan home visit. Biaya pemeriksaan, obat, atau tindakan tambahan dikonfirmasi terpisah."
+    }
+  ],
+  "chatbot_rules": {
+    "dental_scaling": "Dental cleaning/scaling tidak ditampilkan sebagai layanan berharga. Jika ditanyakan, arahkan pelanggan untuk menghubungi admin Clover Vet.",
+    "boarding_units": "Rawat inap dan pet hotel selalu ditampilkan dengan satuan per malam.",
+    "injection_services": "Jangan tampilkan layanan injeksi atau obat racik dari daftar layanan.",
+    "catheter_distinction": "Bedakan jasa pemasangan urin kateter dari barang kateter. Jangan menjumlahkan atau menyamakan keduanya; jelaskan keduanya sebagai komponen berbeda jika pelanggan menanyakan rincian.",
+    "other_animals": "Gunakan label spesies 'lainnya' untuk hewan selain kucing dan anjing pada layanan umum yang relevan."
+  }
+}

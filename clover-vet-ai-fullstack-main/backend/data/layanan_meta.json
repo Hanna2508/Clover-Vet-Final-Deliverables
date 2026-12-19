@@ -1,0 +1,916 @@
+[
+  {
+    "service_id": "SVC-001",
+    "kategori": "konsultasi_dan_pemeriksaan",
+    "nama": "Konsultasi dan pemeriksaan dokter",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-002",
+    "kategori": "konsultasi_dan_pemeriksaan",
+    "nama": "Jasa dokter kontrol",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-003",
+    "kategori": "vaksinasi",
+    "nama": "Felocell 3 (Vaksin F3)",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-004",
+    "kategori": "vaksinasi",
+    "nama": "Felocell 4 (Vaksin F4)",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-005",
+    "kategori": "vaksinasi",
+    "nama": "Vaksin Rabies",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-006",
+    "kategori": "vaksinasi",
+    "nama": "Felocell 3 + Rabies",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-007",
+    "kategori": "vaksinasi",
+    "nama": "Felocell 4 + Rabies",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-008",
+    "kategori": "vaksinasi",
+    "nama": "Vanguard 5L",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-009",
+    "kategori": "vaksinasi",
+    "nama": "Vanguard 5L4CV",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-010",
+    "kategori": "vaksinasi",
+    "nama": "Vaksin Rabies",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-011",
+    "kategori": "vaksinasi",
+    "nama": "Vanguard 5L + Rabies",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-012",
+    "kategori": "vaksinasi",
+    "nama": "Vanguard 5L4CV + Rabies",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-013",
+    "kategori": "sterilisasi",
+    "nama": "Steril kucing jantan",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-014",
+    "kategori": "sterilisasi",
+    "nama": "Steril kucing betina",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-015",
+    "kategori": "sterilisasi",
+    "nama": "Steril anjing jantan small breed (<5 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-016",
+    "kategori": "sterilisasi",
+    "nama": "Steril anjing betina small breed (<5 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-017",
+    "kategori": "sterilisasi",
+    "nama": "Steril anjing jantan medium breed (5–12 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-018",
+    "kategori": "sterilisasi",
+    "nama": "Steril anjing betina medium breed (5–12 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-019",
+    "kategori": "sterilisasi",
+    "nama": "Steril anjing jantan large breed (>12 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-020",
+    "kategori": "sterilisasi",
+    "nama": "Steril anjing betina large breed (>12 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": false,
+    "status": "perlu_konfirmasi"
+  },
+  {
+    "service_id": "SVC-021",
+    "kategori": "grooming",
+    "nama": "Grooming kucing sehat",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-022",
+    "kategori": "grooming",
+    "nama": "Grooming kucing kutu",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-023",
+    "kategori": "grooming",
+    "nama": "Grooming kucing jamur",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-024",
+    "kategori": "grooming",
+    "nama": "Grooming kucing kombinasi",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-025",
+    "kategori": "grooming",
+    "nama": "Grooming anjing sehat small breed (<5 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-026",
+    "kategori": "grooming",
+    "nama": "Grooming anjing kutu small breed (<5 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-027",
+    "kategori": "grooming",
+    "nama": "Grooming anjing jamur small breed (<5 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-028",
+    "kategori": "grooming",
+    "nama": "Grooming anjing kombinasi small breed (<5 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-029",
+    "kategori": "grooming",
+    "nama": "Grooming anjing sehat medium breed (5–10 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-030",
+    "kategori": "grooming",
+    "nama": "Grooming anjing kutu medium breed (5–10 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-031",
+    "kategori": "grooming",
+    "nama": "Grooming anjing jamur medium breed (5–10 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-032",
+    "kategori": "grooming",
+    "nama": "Grooming anjing kombinasi medium breed (5–10 kg)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-033",
+    "kategori": "pet_hotel",
+    "nama": "Pet hotel kucing termasuk dry food",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-034",
+    "kategori": "pet_hotel",
+    "nama": "Pet hotel kucing membawa pakan sendiri",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-035",
+    "kategori": "pet_hotel",
+    "nama": "Pet hotel anjing small breed",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-036",
+    "kategori": "pet_hotel",
+    "nama": "Pet hotel anjing medium breed",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-037",
+    "kategori": "pet_hotel",
+    "nama": "Pet hotel anjing large breed",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-038",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (<3 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-039",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (3–5 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-040",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (5–10 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-041",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (10–15 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-042",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (15–20 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-043",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (20–25 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-044",
+    "kategori": "home_visit",
+    "nama": "Biaya kunjungan dokter ke rumah (25–30 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-045",
+    "kategori": "antar_jemput",
+    "nama": "Antar-jemput hewan (<3 km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-046",
+    "kategori": "antar_jemput",
+    "nama": "Antar-jemput hewan (>3 km, tambahan per km)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-047",
+    "kategori": "tindakan_poli",
+    "nama": "Tindakan Infus IV",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": false,
+    "status": "perlu_konfirmasi"
+  },
+  {
+    "service_id": "SVC-048",
+    "kategori": "tindakan_poli",
+    "nama": "Tindakan Infus SC",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-049",
+    "kategori": "tindakan_poli",
+    "nama": "Infus tambahan per botol",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-050",
+    "kategori": "tindakan_poli",
+    "nama": "Nebulizer per sesi (15 menit)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-051",
+    "kategori": "tindakan_poli",
+    "nama": "Oksigenasi per sesi (15 menit)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-052",
+    "kategori": "laboratorium",
+    "nama": "Pemeriksaan lab telinga",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-053",
+    "kategori": "laboratorium",
+    "nama": "Pemeriksaan lab kulit",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-054",
+    "kategori": "laboratorium",
+    "nama": "Pemeriksaan ulas darah",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-055",
+    "kategori": "laboratorium",
+    "nama": "Pemeriksaan pewarnaan sampel (sitologi)",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-056",
+    "kategori": "laboratorium",
+    "nama": "Pemeriksaan lab urine",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-057",
+    "kategori": "laboratorium",
+    "nama": "Test Kit CPV",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-058",
+    "kategori": "laboratorium",
+    "nama": "Test Kit Tri combo",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-059",
+    "kategori": "laboratorium",
+    "nama": "Test Kit FPV",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-060",
+    "kategori": "laboratorium",
+    "nama": "Test Kit Toxo",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-061",
+    "kategori": "laboratorium",
+    "nama": "Hematologi darah",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-062",
+    "kategori": "laboratorium",
+    "nama": "Kimia darah",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-063",
+    "kategori": "laboratorium",
+    "nama": "Cek darah lengkap",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-064",
+    "kategori": "laboratorium",
+    "nama": "USG",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-065",
+    "kategori": "laboratorium",
+    "nama": "Gula darah",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-066",
+    "kategori": "laboratorium",
+    "nama": "X-ray 2 view",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-067",
+    "kategori": "laboratorium",
+    "nama": "X-ray 4 view",
+    "spesies": [
+      "anjing",
+      "kucing",
+      "lainnya"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-068",
+    "kategori": "tindakan_bedah",
+    "nama": "Enukleasi kucing",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-069",
+    "kategori": "tindakan_bedah",
+    "nama": "Enukleasi anjing <5 kg",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-070",
+    "kategori": "tindakan_bedah",
+    "nama": "Pembersihan luka",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-071",
+    "kategori": "tindakan_bedah",
+    "nama": "Jahit luka",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-072",
+    "kategori": "rawat_inap",
+    "nama": "Rawat inap kucing non-infeksius",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-073",
+    "kategori": "rawat_inap",
+    "nama": "Rawat inap kucing infeksius",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-074",
+    "kategori": "rawat_inap",
+    "nama": "Rawat inap kucing observasi",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-075",
+    "kategori": "rawat_inap",
+    "nama": "Rawat inap anjing non-infeksius",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-076",
+    "kategori": "rawat_inap",
+    "nama": "Rawat inap anjing infeksius",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-077",
+    "kategori": "rawat_inap",
+    "nama": "Rawat inap anjing observasi",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-078",
+    "kategori": "grooming_tambahan",
+    "nama": "Gosok gigi",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-079",
+    "kategori": "grooming_tambahan",
+    "nama": "Lion Cut",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-080",
+    "kategori": "grooming_tambahan",
+    "nama": "Cukur gimbal",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-081",
+    "kategori": "grooming_tambahan",
+    "nama": "Cukur rapih",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-082",
+    "kategori": "pemasangan_urin_kateter",
+    "nama": "Jasa pemasangan urin kateter kucing",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-083",
+    "kategori": "pemasangan_urin_kateter",
+    "nama": "Jasa pemasangan urin kateter anjing",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": false,
+    "status": "perlu_konfirmasi"
+  },
+  {
+    "service_id": "SVC-084",
+    "kategori": "barang_kateter_urin",
+    "nama": "Kateter urin kucing (barang)",
+    "spesies": [
+      "kucing"
+    ],
+    "show_price": true,
+    "status": "aktif"
+  },
+  {
+    "service_id": "SVC-085",
+    "kategori": "barang_kateter_urin",
+    "nama": "Kateter urin anjing (barang)",
+    "spesies": [
+      "anjing"
+    ],
+    "show_price": false,
+    "status": "perlu_konfirmasi"
+  }
+]

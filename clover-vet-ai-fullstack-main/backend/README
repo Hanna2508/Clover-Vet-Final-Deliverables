@@ -1,0 +1,498 @@
+# 🐾 Clover Vet Capstone Project — A26-CS123
+ 
+**AI-Powered Appointment Booking and Patient Data Management for Clover Vet Pamulang**
+ 
+Ini adalah **backend (REST API)** dari proyek tersebut.
+ 
+## 📌 Tentang Proyek
+ 
+Clover Vet Capstone adalah proyek yang berfokus pada peningkatan proses booking janji temu dan pendaftaran pasien di Clover Vet Pamulang.
+ 
+Saat ini klinik menerima booking lewat beberapa saluran, antara lain WhatsApp dengan Google Form dan kunjungan langsung (walk-in) dengan pencatatan data manual. Proses yang terpisah-pisah ini menyulitkan pemusatan informasi booking dan pengelolaan catatan janji temu secara efisien.
+ 
+Untuk mengatasinya, proyek ini mengusulkan solusi terpadu berupa **chatbot berbasis AI** dan **dashboard admin**. Chatbot menjadi saluran terpusat bagi pelanggan untuk membuat booking dan menanyakan informasi awal tentang layanan klinik. Dashboard admin membantu staf klinik mengelola dan memantau informasi booking di satu tempat.
+ 
+Dengan menggabungkan Data Science, AI Engineering, dan Full-Stack Development, proyek ini menyatukan wawasan berbasis data, interaksi berbasis AI, dan pengembangan aplikasi dalam satu solusi.
+ 
+## Tentang Backend Ini
+ 
+Backend mengelola booking, pasien, rekam medis, tagihan, penggajian karyawan, dan chat WhatsApp yang dilayani chatbot lalu bisa diambil alih staf dari dashboard.
+ 
+Backend ini dipakai oleh tiga pihak:
+ 
+| Pihak | Cara mengakses | Keterangan |
+| --- | --- | --- |
+| Dashboard staf (web) | JWT `Authorization: Bearer <token>` | Superadmin, dokter, admin, paramedis/groomer |
+| Chatbot (AE) | Header `X-Service-Key` | Server ke server |
+| WhatsApp lewat Evolution API | Header `x-webhook-rahasia` | Webhook pesan masuk |
+ 
+## Daftar Isi
+ 
+- [Fitur](#fitur)
+- [Teknologi](#teknologi)
+- [Struktur Folder](#struktur-folder)
+- [Repositori Terkait](#repositori-terkait)
+- [Prasyarat](#prasyarat)
+- [Instalasi](#instalasi)
+- [Konfigurasi `.env`](#konfigurasi-env)
+- [Menjalankan Server](#menjalankan-server)
+- [Peran dan Hak Akses](#peran-dan-hak-akses)
+- [Ringkasan Endpoint](#ringkasan-endpoint)
+- [Format Error](#format-error)
+- [Pembatasan Permintaan](#pembatasan-permintaan)
+- [Integrasi Eksternal](#integrasi-eksternal)
+- [Aturan Bisnis](#aturan-bisnis)
+- [Skrip Bantu](#skrip-bantu)
+- [Testing](#testing)
+- [Catatan Deployment](#catatan-deployment)
+ 
+## Fitur
+ 
+- **Autentikasi dan otorisasi**: login JWT, 4 peran, token otomatis tidak berlaku saat kata sandi diganti atau akun dinonaktifkan.
+- **Booking**: ketersediaan slot per jalur (medis dan grooming), pembuatan booking oleh admin maupun chatbot, ubah status dan jadwal.
+- **Pasien**: data pemilik dan hewan dengan nomor pasien otomatis (`PSN-001`).
+- **Rekam medis**: pembuatan, pembaruan, dan finalisasi (`RM-0001`).
+- **Tagihan**: item layanan dan barang, revisi dengan riwayat, diskon, pembayaran (`INV-YYYYMMDD-001`).
+- **Katalog layanan dan barang**: kategori layanan, harga per spesies, dan inventaris barang.
+- **Penggajian**: fee per peran, lembur, rating Google Maps, penyesuaian, slip gaji, dan finalisasi bulanan.
+- **Chat WhatsApp**: riwayat percakapan, balasan staf dari dashboard, saklar chatbot per percakapan, penyerahan otomatis ke admin kalau chatbot gagal.
+- **Foto pelanggan**: foto dari WhatsApp disimpan ke Cloudflare R2 (atau folder lokal) dan ditampilkan lewat URL bertanda tangan.
+- **Statistik dan log aktivitas**: ringkasan dashboard, statistik booking dan kunjungan, serta jejak aksi staf.
+ 
+## Teknologi
+ 
+- Node.js 20 atau lebih baru (ES Modules)
+- Express 5, Helmet, CORS, express-rate-limit
+- PostgreSQL (`pg`)
+- JWT (`jsonwebtoken`) dan `bcryptjs`
+- Validasi dengan Zod
+- Cloudflare R2 lewat `@aws-sdk/client-s3` (opsional)
+- Test runner bawaan Node (`node --test`)
+ 
+## Struktur Folder
+ 
+```
+.
+├── data/                      # Data awal harga dan metadata layanan (JSON)
+├── media-lokal/               # Penyimpanan foto lokal (cadangan kalau R2 tidak diisi)
+├── scripts/
+│   ├── cek-integrasi.js       # Laporan kesehatan seluruh jalur data
+│   ├── seedHargaLayanan.js    # Mengisi tabel harga_layanan dan barang dari data/*.json
+│   └── ujiChat.js             # Simulasi pelanggan WhatsApp tanpa Evolution
+└── src/
+    ├── server.js              # Titik masuk: cek .env, jalankan server, tugas berkala
+    ├── app.js                 # Susunan middleware dan pemasangan route
+    ├── config/                # Aturan booking, skema gaji, item tagihan, pembayaran
+    ├── db/                    # pool.js, schema.sql, buatPengguna.js
+    ├── integrasi/             # Tes integrasi (database sementara + API sungguhan)
+    ├── middleware/            # Auth, kunci layanan/webhook, pembatas, log aktivitas, galat
+    ├── routes/                # Definisi endpoint
+    ├── services/              # Logika bisnis dan akses database
+    ├── utils/                 # Fungsi bantu (galat, waktu, normalisasi, tanda media, dll.)
+    └── validasi/              # Skema validasi input
+```
+ 
+Berkas `*.test.js` berada di sebelah kode yang diuji.
+ 
+## Repositori Terkait
+ 
+| Bagian | Lokasi |
+| --- | --- |
+| Fullstack (monorepo: `admin`, `backend`, `pelanggan`) | https://github.com/Clover-Vet-Capstone/clover-vet-ai-fullstack |
+| Chatbot (AI Engineering) | https://github.com/Clover-Vet-Capstone/clover-vet-genai-engineer |
+ 
+Di monorepo fullstack, folder `admin`, `backend`, dan `pelanggan` berada sejajar:
+ 
+```
+clover-vet-ai-fullstack/
+├── admin/        # Dashboard staf
+├── backend/      # README ini
+└── pelanggan/    # Sisi pelanggan
+```
+ 
+## Prasyarat
+ 
+- Node.js >= 20
+- PostgreSQL yang sudah berjalan
+- (Opsional) Evolution API v2 untuk WhatsApp
+- (Opsional) Layanan chatbot dan API klasifikasi intent
+- (Opsional) Bucket Cloudflare R2 untuk foto pelanggan
+ 
+## Instalasi
+ 
+1. **Clone repo dan pasang dependensi** dari dalam folder `backend`:
+ 
+   ```bash
+   git clone https://github.com/Clover-Vet-Capstone/clover-vet-ai-fullstack.git
+   cd clover-vet-ai-fullstack/backend
+   npm install
+   ```
+ 
+   > `package.json` backend memuat dependensi `clover-vet-ai` dengan `file:..`, yang menunjuk ke folder induk repo. Jadi backend harus dijalankan dari dalam monorepo, bukan disalin sendirian.
+ 
+2. **Buat file `.env`**:
+ 
+   ```bash
+   cp .env.example .env
+   ```
+ 
+   Lalu isi nilainya, lihat [Konfigurasi `.env`](#konfigurasi-env).
+ 
+3. **Buat database dan tabelnya.** `schema.sql` membuat semuanya dari nol (tanpa `DROP`), jadi jalankan sekali pada database kosong:
+ 
+   ```bash
+   createdb clover_vet
+   psql -U postgres -d clover_vet -f src/db/schema.sql
+   ```
+ 
+   Skema ini sekaligus mengisi data awal: kategori sistem dan daftar layanan.
+ 
+   > **Data dokter tidak disertakan di repo** (demi privasi). Tambahkan sendiri minimal satu dokter, lihat langkah berikutnya.
+
+   Untuk database yang sudah dibuat sebelum penggabungan layanan Grooming/Cukur, jalankan migrasi ini satu kali:
+
+   ```bash
+   psql -U postgres -d clover_vet -f src/db/migrations/20261215_grooming_cukur.sql
+   ```
+
+   Baris layanan Cukur lama dipertahankan nonaktif agar referensi tagihan dan riwayat tetap utuh.
+ 
+4. **Tambahkan data dokter.** Tabel `dokter` dibiarkan kosong di repo. Tanpa isi, dropdown dokter di dashboard kosong, pemeriksaan `npm run cek:integrasi` melaporkan gagal pada "Ada dokter aktif", dan **tes integrasi gagal**. Isi dengan nama dokter yang sebenarnya:
+ 
+   ```sql
+   INSERT INTO dokter (nama, aktif) VALUES
+     ('drh. Nama Dokter 1', TRUE),
+     ('drh. Nama Dokter 2', TRUE);
+   ```
+ 
+   Jalankan lewat `psql` ke database aplikasi. Untuk **tes integrasi** lihat catatan di bagian [Testing](#testing), karena tes memakai database sementara yang dibuat dari `schema.sql`.
+ 
+5. **(Opsional) Isi daftar harga layanan dan barang** dari `data/layanan_harga.json` dan `data/layanan_meta.json`:
+ 
+   ```bash
+   npm run seed-harga
+   ```
+ 
+6. **Buat akun superadmin pertama**:
+ 
+   ```bash
+   npm run buat-pengguna -- <nama_pengguna> superadmin
+   ```
+ 
+   Kata sandi (minimal 8 karakter) ditanyakan saat skrip berjalan. Format lengkapnya:
+ 
+   ```bash
+   npm run buat-pengguna -- <nama_pengguna> <superadmin|dokter|admin|paramedis_groomer> [karyawan_id]
+   ```
+ 
+   Kalau nama pengguna sudah ada, kata sandi dan perannya diperbarui dan akunnya diaktifkan lagi.
+ 
+## Konfigurasi `.env`
+ 
+Server menolak menyala kalau variabel **wajib** belum diisi.
+ 
+### Wajib
+ 
+| Variabel | Keterangan |
+| --- | --- |
+| `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | Koneksi PostgreSQL |
+| `JWT_RAHASIA` | Kunci penanda tangan JWT. Pakai string acak minimal 32 karakter |
+| `SERVICE_KEY` | Kunci yang dikirim chatbot lewat header `X-Service-Key` |
+ 
+### Umum
+ 
+| Variabel | Bawaan | Keterangan |
+| --- | --- | --- |
+| `PORT` | `3000` | Port server |
+| `NODE_ENV` | `development` | Isi `production` di produksi |
+| `JWT_BERLAKU` | `8h` | Masa berlaku token |
+| `CORS_ORIGIN` | kosong | Daftar alamat dashboard dipisah koma. Kalau kosong: terbuka saat development, tertutup saat production |
+| `TRUST_PROXY` | `1` | Jumlah proxy di depan backend (Cloudflare Tunnel, Nginx, dll.) supaya IP pengunjung terbaca benar |
+ 
+### Pembatas permintaan
+ 
+| Variabel | Bawaan | Keterangan |
+| --- | --- | --- |
+| `LOGIN_MAKS_PERCOBAAN` | `10` | Maks. percobaan login gagal per IP per jendela |
+| `LOGIN_JENDELA_MENIT` | `15` | Lama jendela (menit) |
+| `API_MAKS_PER_MENIT` | `1200` | Batas permintaan dashboard per IP per menit |
+| `KUNCI_SALAH_MAKS_PERCOBAAN` | `30` | Maks. percobaan dengan kunci/rahasia salah di jalur server-ke-server |
+ 
+### Chatbot dan klasifikasi intent
+ 
+| Variabel | Bawaan | Keterangan |
+| --- | --- | --- |
+| `CHATBOT_URL` | `http://127.0.0.1:8001` | Alamat layanan chatbot |
+| `CHATBOT_KEY` | kosong | Dikirim ke chatbot lewat header `X-Chatbot-Key` |
+| `CHATBOT_TIMEOUT_MS` | `30000` | Batas waktu panggilan ke chatbot |
+| `INTENT_API_URL` | `http://127.0.0.1:8000` | Alamat API klasifikasi intent |
+| `INTENT_TIMEOUT_MS` | `3000` | Batas waktu klasifikasi intent |
+ 
+### WhatsApp (Evolution API)
+ 
+| Variabel | Bawaan | Keterangan |
+| --- | --- | --- |
+| `EVOLUTION_API_URL`, `EVOLUTION_API_KEY`, `EVOLUTION_INSTANCE` | kosong | Kalau salah satu kosong, balasan staf dari dashboard tidak terkirim ke WhatsApp (server tetap jalan dan hanya menampilkan peringatan) |
+| `NGROK_URL` | kosong | Alamat publik saat development |
+| `EVOLUTION_WEBHOOK_RAHASIA` | kosong | Rahasia webhook, dikirim Evolution lewat header `x-webhook-rahasia` |
+| `EVOLUTION_WEBHOOK_IZINKAN_QUERY` | kosong | Isi `1` untuk sementara menerima rahasia lewat `?rahasia=`. Hapus setelah header dipakai |
+| `WEBHOOK_BODY_LIMIT` | `15mb` | Batas body webhook (foto dalam base64) |
+| `WEBHOOK_DEBOUNCE_MS` | `8000` | Jeda penggabungan pesan beruntun dari pelanggan |
+| `WEBHOOK_JEDA_BUBBLE_MS` | `1500` | Jeda dasar antar bubble balasan |
+| `WEBHOOK_JEDA_BUBBLE_MAKS_MS` | `6000` | Batas atas jeda antar bubble |
+| `WEBHOOK_SIMULASI` | kosong | Isi `1` hanya untuk uji tanpa Evolution. **Jangan dipakai di produksi** |
+ 
+### Media (foto pelanggan)
+ 
+| Variabel | Bawaan | Keterangan |
+| --- | --- | --- |
+| `MEDIA_BASE_URL` | `http://localhost:3000/media` | Alamat dasar URL foto |
+| `MEDIA_MAKS_MB` | `8` | Ukuran maksimal foto |
+| `MEDIA_DIR` | `media-lokal` | Folder penyimpanan lokal |
+| `R2_ENDPOINT`, `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`, `R2_BUCKET`, `R2_PUBLIC_URL` | kosong | Kalau kelimanya terisi, foto disimpan ke Cloudflare R2. Kalau tidak, ke `MEDIA_DIR` |
+ 
+## Menjalankan Server
+ 
+```bash
+npm run dev     # mode pengembangan, restart otomatis saat file berubah
+npm start       # mode produksi
+```
+ 
+Pengecekan cepat:
+ 
+```bash
+curl http://localhost:3000/health
+# {"status":"ok","database":"terhubung","waktu":"..."}
+```
+ 
+Saat menyala, server juga:
+ 
+- menyerahkan ke admin semua chat yang belum dibalas,
+- menutup sesi booking chatbot yang kedaluwarsa setiap 10 menit,
+- berhenti dengan rapi saat menerima `SIGTERM` / `SIGINT` (menyelesaikan request berjalan dan menutup koneksi database).
+ 
+## Peran dan Hak Akses
+ 
+| Peran | Akses |
+| --- | --- |
+| `superadmin` | Semuanya, termasuk gaji, pengguna, karyawan, katalog, dan log aktivitas |
+| `dokter` | Operasional klinik dan rekam medis. Melihat data karyawan tanpa informasi gaji |
+| `admin` | Operasional klinik: pasien, booking, tagihan, chat, layanan. Tanpa rekam medis |
+| `paramedis_groomer` | Dashboard ringkasan, statistik, profil sendiri, dan slip gaji sendiri |
+ 
+## Ringkasan Endpoint
+ 
+Semua endpoint berawalan `/api`, kecuali `/health`, `/`, dan `/media/:nama`. Body dan respons berformat JSON.
+ 
+**Keterangan akses:** 🌐 tanpa autentikasi · 🔑 token valid (semua peran) · 🏥 operasional (`superadmin`, `dokter`, `admin`) · 🩺 klinis (`superadmin`, `dokter`) · 👑 `superadmin` · 🤖 `X-Service-Key`
+ 
+### Autentikasi dan pengguna
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| POST | `/auth/masuk` | 🌐 | Login (`nama_pengguna`, `kata_sandi`), mengembalikan token |
+| GET | `/auth/saya` | 🔑 | Profil akun yang sedang login |
+| POST | `/auth/ganti-kata-sandi` | 🔑 | Ganti kata sandi sendiri |
+| GET, POST | `/pengguna` | 👑 | Daftar dan buat pengguna |
+| GET, PATCH | `/pengguna/:id` | 👑 | Detail dan ubah pengguna |
+| PUT | `/pengguna/:id/kata-sandi` | 👑 | Reset kata sandi pengguna |
+ 
+### Booking
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| GET, POST | `/booking` | 🏥 | Daftar dan buat booking |
+| GET, PATCH | `/booking/:booking_id` | 🏥 | Detail dan ubah booking (`CVB-0001`) |
+| PATCH | `/booking/:booking_id/status` | 🏥 | Ubah status |
+| PATCH | `/booking/:booking_id/jadwal` | 🏥 | Ubah jadwal |
+ 
+### Pasien dan rekam medis
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| GET, POST | `/pasien` | 🏥 | Daftar dan tambah pasien |
+| GET, PATCH | `/pasien/:id` | 🏥 | Detail dan ubah pasien |
+| DELETE | `/pasien/:id` | 👑 | Hapus pasien |
+| GET, POST | `/rekam-medis` | 🩺 | Daftar dan buat rekam medis |
+| GET, PATCH | `/rekam-medis/:no_rm` | 🩺 | Detail dan ubah rekam medis |
+| POST | `/rekam-medis/:no_rm/finalisasi` | 🩺 | Kunci rekam medis (tidak bisa diubah lagi) |
+ 
+### Tagihan
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| GET, POST | `/tagihan` | 🏥 | Daftar dan buat tagihan |
+| GET | `/tagihan/:no_tagihan` | 🏥 | Detail tagihan |
+| POST | `/tagihan/:no_tagihan/revisi` | 🏥 | Revisi isi tagihan (riwayat revisi tercatat) |
+| POST | `/tagihan/:no_tagihan/pembayaran` | 🏥 | Catat pembayaran |
+| PATCH | `/tagihan/:no_tagihan/diskon` | 🏥 | Atur diskon |
+ 
+### Layanan, katalog, dan barang
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| GET | `/layanan`, `/dokter`, `/referensi` | 🏥 | Data referensi untuk form |
+| GET | `/layanan/:id` | 🏥 | Detail layanan |
+| POST, PATCH, DELETE | `/layanan`, `/layanan/:id` | 👑 | Kelola layanan |
+| GET | `/kategori-layanan` | 🏥 | Daftar kategori |
+| POST, PATCH, DELETE | `/kategori-layanan`, `/kategori-layanan/:id` | 👑 | Kelola kategori (kategori sistem tidak bisa dihapus) |
+| GET | `/katalog-layanan` | 🏥 | Katalog harga per spesies. Filter: `kategori`, `spesies`, `q`, `aktif` |
+| PATCH | `/katalog-layanan/:id` | 👑 | Ubah item katalog |
+| GET | `/barang` | 🏥 | Daftar barang |
+| POST, PATCH, DELETE | `/barang`, `/barang/:id` | 👑 | Kelola barang |
+ 
+### Karyawan dan gaji
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| GET | `/karyawan` | 🏥 | Daftar karyawan untuk dropdown |
+| GET | `/karyawan/ringkasan`, `/karyawan/lengkap`, `/karyawan/:id` | 👑 🩺 | Data karyawan (dokter tidak melihat info gaji) |
+| POST, PATCH | `/karyawan`, `/karyawan/:id` | 👑 | Tambah dan ubah karyawan |
+| GET | `/gaji/saya` | 🔑 | Slip gaji sendiri |
+| GET | `/gaji?bulan=YYYY-MM` | 👑 | Laporan gaji semua karyawan |
+| GET | `/gaji/:karyawan_id` | 👑 | Slip gaji per karyawan |
+| GET, POST | `/gaji/finalisasi` | 👑 | Status dan proses finalisasi gaji bulanan |
+| PUT | `/gaji/penyesuaian`, `/gaji/pengaturan` | 👑 | Penyesuaian dan pengaturan gaji |
+| GET, POST, DELETE | `/lembur`, `/lembur/:id` | 👑 | Catatan jam lembur |
+| GET, PUT | `/rating-gmaps` | 👑 | Rating Google Maps per karyawan per bulan |
+ 
+### Chat dan dashboard
+ 
+| Metode | Endpoint | Akses | Keterangan |
+| --- | --- | --- | --- |
+| GET | `/chat` | 🏥 | Daftar percakapan |
+| GET, POST | `/chat/:room_id/pesan` | 🏥 | Riwayat pesan dan balasan staf (diteruskan ke WhatsApp) |
+| PATCH | `/chat/:room_id/chatbot` | 🏥 | Aktifkan atau matikan chatbot untuk satu percakapan |
+| GET | `/ringkasan` | 🔑 | Kartu, jadwal, dan antrean hari ini |
+| GET | `/statistik/booking`, `/statistik/kunjungan` | 🔑 | Statistik booking dan kunjungan |
+| GET | `/aktivitas` | 👑 | Log aktivitas. Filter: `pengguna_id`, `aksi`, `tanggal_dari`, `tanggal_sampai`, `halaman`, `per_halaman` |
+| GET | `/media/:nama` | URL bertanda tangan | Foto pelanggan (`?exp=&sig=`), dibuat oleh API chat |
+ 
+### Endpoint untuk chatbot (`X-Service-Key`)
+ 
+| Metode | Endpoint | Keterangan |
+| --- | --- | --- |
+| GET | `/chatbot/ping` | Mengecek kunci layanan |
+| GET | `/availability?service=&date=YYYY-MM-DD` | Slot tersedia |
+| POST | `/bookings` | Buat booking (201 baru, 200 kalau sudah ada) |
+| GET | `/config` | Aturan booking dan layanan yang bisa dibooking |
+| GET | `/chatbot/layanan` | Harga layanan. Filter: `kategori`, `spesies`, `q` |
+| GET | `/chatbot/layanan-booking` | Layanan yang bisa dibooking |
+| GET, PATCH | `/chatbot/sesi/:room_id` | Baca dan simpan progres booking |
+| POST | `/chatbot/sesi/:room_id/selesai` | Tutup sesi dan buat booking |
+| POST | `/chatbot/sesi/:room_id/batal` | Batalkan sesi |
+| GET | `/chatbot/status/:room_id` | Status chatbot untuk satu percakapan |
+| POST | `/chatbot/pesan` | Catat pesan |
+ 
+### Webhook dan kesehatan
+ 
+| Metode | Endpoint | Keterangan |
+| --- | --- | --- |
+| POST | `/api/webhook/evolution` | Pesan masuk dari Evolution (`x-webhook-rahasia`). Dibalas `200` segera, diproses di latar belakang |
+| GET | `/health` | Cek server dan koneksi database |
+ 
+## Format Error
+ 
+Semua error memakai bentuk yang sama:
+ 
+```json
+{
+  "error": {
+    "kode": "DATA_TIDAK_VALID",
+    "pesan": "Data tidak valid",
+    "detail": {
+      "fields": [{ "field": "tanggal", "pesan": "Wajib diisi" }]
+    }
+  }
+}
+```
+ 
+| HTTP | Kode | Arti |
+| --- | --- | --- |
+| 401 | `TOKEN_TIDAK_VALID` | Token salah, kedaluwarsa, atau sudah dicabut |
+| 401 | `KREDENSIAL_SALAH` | Nama pengguna atau kata sandi salah |
+| 401 | `KUNCI_LAYANAN_SALAH` | `X-Service-Key` atau rahasia webhook salah |
+| 403 | `AKSES_DITOLAK` | Peran tidak berhak |
+| 404 | `TIDAK_DITEMUKAN` | Data tidak ada |
+| 409 | `SLOT_PENUH`, `DUPLIKAT_BOOKING`, `DUPLIKAT_DATA`, `MASIH_DIPAKAI`, `SUDAH_FINAL` | Bentrok dengan data yang ada |
+| 422 | `DATA_TIDAK_VALID`, `KUNCI_IDEMPOTENSI_BENTROK`, `PERPINDAHAN_STATUS_TIDAK_VALID` | Input tidak lolos validasi |
+| 429 | `TERLALU_BANYAK_PERCOBAAN`, `TERLALU_BANYAK_PERMINTAAN` | Kena pembatas |
+| 502 | `GAGAL_KIRIM_WHATSAPP` | Pesan gagal diteruskan ke WhatsApp |
+| 503 | `EVOLUTION_BELUM_DIKONFIGURASI` | `EVOLUTION_*` belum diisi |
+ 
+## Pembatasan Permintaan
+ 
+- **Login**: percobaan gagal dibatasi per IP (bawaan 10 per 15 menit). Login yang berhasil tidak dihitung.
+- **Dashboard staf**: 1200 permintaan per IP per menit (longgar karena frontend melakukan polling).
+- **Jalur server-ke-server** (`/chatbot/*`, `/bookings`, `/availability`, `/webhook/*`): lalu lintas yang benar tidak pernah dibatasi, hanya percobaan dengan kunci salah (401) yang dihitung.
+ 
+Kalau backend berada di belakang proxy atau tunnel, **isi `TRUST_PROXY`**. Kalau tidak, semua pengguna terlihat berasal dari satu IP dan satu orang yang salah sandi bisa mengunci semua orang.
+ 
+## Integrasi Eksternal
+ 
+**Evolution API (WhatsApp).** Arahkan webhook Evolution ke `POST /api/webhook/evolution` untuk event `messages.upsert`, dan kirim rahasia lewat header `x-webhook-rahasia`. Pesan beruntun dari pelanggan digabung (debounce), diteruskan ke chatbot, lalu balasannya dikirim per bubble. Foto dari pelanggan disimpan ke media storage dan muncul di dashboard.
+ 
+**Chatbot (AE-2).** Backend memanggil `POST {CHATBOT_URL}/chatbot/balas` dengan header `X-Chatbot-Key`. Kalau chatbot mati, lambat, atau menolak, percakapan otomatis diserahkan ke admin dan pelanggan mendapat pesan netral. Chatbot sendiri memakai endpoint `X-Service-Key` di atas untuk cek slot, simpan progres, dan membuat booking.
+ 
+**Klasifikasi intent (AE-1).** `POST {INTENT_API_URL}/predict` dipanggil untuk setiap pesan pelanggan. Kalau layanan ini tidak tersedia, chatbot tetap berjalan tanpa hasil intent.
+ 
+**Media storage.** Foto disimpan ke Cloudflare R2 kalau kelima variabel `R2_*` terisi, kalau tidak ke folder `MEDIA_DIR`. Dashboard memuat foto lewat URL bertanda tangan yang masa berlakunya terbatas.
+ 
+## Aturan Bisnis
+ 
+**Booking** (`src/config/aturan.js`)
+ 
+- Zona waktu `Asia/Jakarta`, buka mulai 09:00, slot terakhir 20:00, durasi slot 30 menit.
+- Kapasitas 1 per slot per jalur (medis dan grooming dihitung terpisah).
+- Booking minimal 2 jam sebelumnya dan maksimal 14 hari ke depan.
+- Status: `menunggu` → `dikonfirmasi` → `selesai`. `menunggu` dan `dikonfirmasi` bisa menjadi `dibatalkan`. Status `selesai` dan `dibatalkan` bersifat final.
+- Saluran: `chatbot_whatsapp`, `admin_whatsapp`.
+ 
+**Tagihan**
+ 
+- Nomor tagihan `INV-YYYYMMDD-001` berurut per hari dan tetap sama setelah revisi (`revisi_ke` bertambah, kondisi sebelum revisi disimpan).
+- Layanan yang belum punya harga belum bisa dimasukkan ke tagihan.
+ 
+**Gaji** (`src/config/skemaGaji.js`, `src/services/hitungGaji.js`)
+ 
+- Periode gaji bulan tertentu berjalan dari tanggal **26 bulan sebelumnya sampai tanggal 25**, dibayar tanggal 1 dan 15 bulan berikutnya.
+- Fee bawaan: tindakan 5%, operasi 10%, rawat inap 5%, grooming Rp5.000, cukur Rp7.500, reservasi Rp5.000, rating Rp5.000. Nilainya bisa diatur per karyawan.
+- Lembur: paramedis tarif tetap Rp13.000 per jam. Dokter, groomer, dan admin memakai gaji pokok / 360 kalau karyawan belum punya tarif sendiri.
+- Hasil gaji bulanan disimpan sebagai snapshot saat difinalisasi.
+ 
+## Skrip Bantu
+ 
+| Perintah | Fungsi |
+| --- | --- |
+| `npm run buat-pengguna -- <nama> <peran> [karyawan_id]` | Membuat atau memperbarui akun |
+| `npm run seed-harga` | Mengisi harga layanan dan barang dari `data/*.json` |
+| `npm run cek:integrasi` | Laporan ✔ / ⚠ / ✘ untuk konfigurasi, database, backend, intent, CORS, dan alur data. Backend harus sudah berjalan. Opsional `CEK_NAMA_PENGGUNA` dan `CEK_KATA_SANDI` di `.env` untuk memeriksa sisi dashboard |
+| `npm run uji:chat` | Berpura-pura jadi pelanggan WhatsApp tanpa Evolution. Butuh `WEBHOOK_SIMULASI=1`. Tambah `-- --lid` untuk alamat `@lid`. Perintah di dalamnya: `:status`, `:baru`, `:keluar` |
+ 
+## Testing
+ 
+```bash
+npm test               # tes unit (node --test), tidak butuh data dokter
+npm run tes:integrasi  # tes integrasi dengan API sungguhan
+```
+ 
+Tes unit hanya menguji logika dan validasi, jadi aman dijalankan tanpa data dokter.
+ 
+**Tes integrasi** membuat database sementara bernama `clover_vet_tes_<timestamp>` dari `src/db/schema.sql`, lalu menghapusnya di akhir, jadi database aslimu tidak tersentuh. Syaratnya PostgreSQL menyala, `.env` terisi, dan user database punya izin `CREATEDB`.
+ 
+> **Penting:** tes integrasi membutuhkan **minimal satu dokter** (beberapa tes memakai `dokter_id: 1`). Karena database tesnya dibuat ulang dari `schema.sql`, menambah dokter ke database aplikasi **tidak membantu**. Tambahkan `INSERT INTO dokter` di bagian akhir `schema.sql` **di salinan lokalmu** sebelum menjalankan tes, dan jangan di-commit kalau berisi nama asli:
+>
+> ```sql
+> INSERT INTO dokter (nama, aktif) VALUES
+>   ('drh. Nama Dokter 1', TRUE),
+>   ('drh. Nama Dokter 2', TRUE);
+> ```
+ 
+## Catatan Deployment
+ 
+- Isi `NODE_ENV=production`, `CORS_ORIGIN` dengan alamat dashboard, dan `TRUST_PROXY` sesuai jumlah proxy.
+- Gunakan `JWT_RAHASIA`, `SERVICE_KEY`, dan `EVOLUTION_WEBHOOK_RAHASIA` yang panjang dan acak. Jangan pernah commit `.env`.
+- Jangan aktifkan `WEBHOOK_SIMULASI` dan hapus `EVOLUTION_WEBHOOK_IZINKAN_QUERY` setelah webhook Evolution memakai header.
+- Server menangani `SIGTERM`, jadi aman dijalankan di Docker atau process manager.
+- Untuk penyimpanan foto yang tahan restart, isi konfigurasi R2 (folder lokal `media-lokal` tidak ikut di-commit).
+ 

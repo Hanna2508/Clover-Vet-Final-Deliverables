@@ -1,0 +1,194 @@
+{
+  "_catatan": "Basis pengetahuan dasar chatbot. Gemini hanya boleh menjawab dari isi file ini + katalog layanan dari database backend (GET /api/chatbot/layanan, data DS Bening). Label keperluan_booking sama persis dengan 10 nilai kolom 'keperluan' di clover_vet_booking_clean.csv (Google Form klinik), jadi keperluan_label di payload booking bisa langsung disimpan backend. Teks '(perlu konfirmasi PIC)' = belum dikonfirmasi PIC Clover Vet.",
+  "nama": "Clover Vet Pamulang",
+  "alamat": "Jalan Pondok Cabe Raya No 71G, Pondok Cabe Udik, Pamulang, Tangerang Selatan, Banten 15418",
+  "maps_url": "https://maps.app.goo.gl/q8Ba29752BoHyEUt9",
+  "jam_operasional": "Setiap hari, pukul 09.00–21.00 WIB (perlu konfirmasi PIC)",
+  "kontak": {
+    "whatsapp_admin": "0813 148 2068",
+    "instagram": "@clover.vet"
+  },
+  "hewan_yang_dilayani": "Kucing, anjing, kelinci, dan hamster (sumber: data booking klinik Okt–Nov 2026)",
+  "jadwal_dokter": "drh. Indra libur setiap hari Rabu; pada hari Rabu layanan medis ditangani drh. Syaiful (sumber: notebook analisis data Bening)",
+  "fasilitas": [
+    "Antar jemput hewan gratis untuk jarak kurang dari 3 km dari klinik (perlu konfirmasi PIC)",
+    "Rawat inap, pet hotel, house call (dokter datang ke rumah), USG, dan X-Ray tersedia (sumber: katalog layanan dan data booking klinik)"
+  ],
+  "syarat_tindakan": {
+    "steril": "Syarat steril: hewan minimal umur 6 bulan dan sehat, puasa makan 8–12 jam dan minum 2–4 jam sebelum tindakan. Hewan betina sebaiknya tidak sedang birahi atau hamil, konsultasikan dulu dengan dokter (sumber: aturan agen Clovie AI-Sales-Agent; perlu konfirmasi PIC)",
+    "dental_scaling": "Syarat scaling gigi: memakai bius, jadi wajib puasa makan 8–12 jam sebelum tindakan. Hewan di atas 7 tahun disarankan cek darah lengkap dulu (sumber: aturan agen Clovie AI-Sales-Agent; perlu konfirmasi PIC)",
+    "vaksinasi": "Syarat vaksin: hewan harus sehat (tidak demam, diare, atau flu) dan sudah diberi obat cacing 1–2 minggu sebelumnya. Vaksin pertama kucing dan anjing mulai umur 8 minggu (sumber: aturan agen Clovie AI-Sales-Agent; perlu konfirmasi PIC)"
+  },
+  "pengingat_puasa": {
+    "_catatan": "Dipakai engine untuk pengingat di pesan booking berhasil, per kode keperluan.",
+    "steril": "puasa makan 8–12 jam dan minum 2–4 jam",
+    "dental_scaling": "puasa makan 8–12 jam"
+  },
+  "kontrol_pasca_tindakan": "Kontrol pasca tindakan GRATIS bila keluhan muncul maksimal 7 hari setelah tindakan di Clover Vet (vaksin, steril, scaling, operasi, dll). Keluhan umum yang bukan akibat tindakan di klinik dikenakan biaya konsultasi biasa (sumber: aturan agen Clovie AI-Sales-Agent; perlu konfirmasi PIC)",
+  "kontrol_pasca_tindakan_hari": 7,
+  "keperluan_booking": [
+    {
+      "kode": "vaksinasi_pengobatan",
+      "label": "Vaksinasi & Pengobatan",
+      "sinonim": [
+        "vaksin",
+        "vaksinasi",
+        "rabies",
+        "periksa",
+        "pemeriksaan",
+        "check up",
+        "cek kesehatan",
+        "konsultasi",
+        "konsul",
+        "kontrol",
+        "berobat",
+        "sakit",
+        "lepas jahitan",
+        "buka jahitan",
+        "injeksi",
+        "suntik",
+        "infus",
+        "obat"
+      ],
+      "bisa_booking_chatbot": true
+    },
+    {
+      "kode": "steril",
+      "label": "Steril Kucing & Anjing",
+      "sinonim": [
+        "steril",
+        "sterilisasi",
+        "kebiri",
+        "kastrasi",
+        "spay",
+        "neuter"
+      ],
+      "bisa_booking_chatbot": true
+    },
+    {
+      "kode": "operasi",
+      "label": "Operasi Mayor & Minor",
+      "sinonim": [
+        "operasi",
+        "bedah",
+        "tindakan",
+        "enukleasi",
+        "jahit luka",
+        "kateter"
+      ],
+      "bisa_booking_chatbot": true
+    },
+    {
+      "kode": "cek_lab",
+      "label": "Cek Laboratorium",
+      "sinonim": [
+        "lab",
+        "laboratorium",
+        "cek darah",
+        "tes darah",
+        "test darah",
+        "rapid test",
+        "test kit",
+        "hematologi",
+        "kimia darah",
+        "cek urine",
+        "sitologi",
+        "usg",
+        "x ray",
+        "xray",
+        "rontgen"
+      ],
+      "bisa_booking_chatbot": true
+    },
+    {
+      "kode": "grooming",
+      "label": "Grooming",
+      "sinonim": [
+        "grooming",
+        "groom",
+        "mandi",
+        "mandiin",
+        "potong kuku",
+        "cukur",
+        "mandi kutu",
+        "mandi jamur",
+        "lion cut",
+        "gosok gigi",
+        "sikat gigi"
+      ],
+      "bisa_booking_chatbot": true
+    },
+    {
+      "kode": "dental_scaling",
+      "label": "Dental Scaling",
+      "sinonim": [
+        "dental scaling",
+        "scaling",
+        "karang gigi",
+        "bersihin gigi",
+        "bersihkan gigi",
+        "pembersihan gigi",
+        "dental"
+      ],
+      "bisa_booking_chatbot": true
+    },
+    {
+      "kode": "rawat_inap",
+      "label": "Rawat Inap",
+      "sinonim": [
+        "rawat inap",
+        "inap",
+        "nginap",
+        "menginap",
+        "opname"
+      ],
+      "bisa_booking_chatbot": false,
+      "_alasan": "butuh pemeriksaan dokter dulu"
+    },
+    {
+      "kode": "pet_hotel",
+      "label": "Pet Hotel",
+      "sinonim": [
+        "pet hotel",
+        "penitipan",
+        "titip",
+        "nitip"
+      ],
+      "bisa_booking_chatbot": false,
+      "_alasan": "butuh durasi titip dan ketersediaan kandang"
+    },
+    {
+      "kode": "house_call",
+      "label": "House Call",
+      "sinonim": [
+        "house call",
+        "home call",
+        "home visit",
+        "homecare",
+        "home care",
+        "ke rumah"
+      ],
+      "bisa_booking_chatbot": false,
+      "_alasan": "butuh alamat kunjungan"
+    },
+    {
+      "kode": "antar_jemput",
+      "label": "Antar Jemput",
+      "sinonim": [
+        "antar jemput",
+        "antarjemput",
+        "jemput",
+        "dijemput",
+        "pick up",
+        "pickup"
+      ],
+      "bisa_booking_chatbot": false,
+      "_alasan": "butuh alamat penjemputan; diatur admin"
+    }
+  ],
+  "belum_tersedia": [
+    "metode pembayaran",
+    "diskon dan promo",
+    "ketentuan reschedule dan pembatalan"
+  ]
+}

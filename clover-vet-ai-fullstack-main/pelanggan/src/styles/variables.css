@@ -1,0 +1,25 @@
+:root {
+    --color-primary: #385C49;
+    --color-button: #426F57;
+    --color-button-text: #E4E4E4;
+    --color-bg: #F9F8F4;
+    --color-footer-bg: #E9F1E7;
+    --color-text: #6B6B6B;
+    --color-star: #F2A93B;
+
+    --font-heading: 'Lora', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --fs-hero: 36px;
+    --fs-section-title: 30px;
+    --fs-logo: 24px;
+    --fs-body: 16px;
+    --fs-button: 15px;
+
+    --radius-button: 9px;
+
+    --color-white: #FFFFFF;
+    --color-border: #e5e5e5;
+    --container-width: 1120px;
+
+}

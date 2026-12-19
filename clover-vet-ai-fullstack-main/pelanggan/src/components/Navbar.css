@@ -1,0 +1,119 @@
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.navbar-inner {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--color-primary);
+}
+
+.navbar-logo-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar-menu a {
+    font-size: 14px;
+    color: var(--color-text);
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s;
+}
+
+.navbar-menu a:hover {
+    color: var(--color-primary);
+}
+
+.navbar-menu a.active {
+    color: var(--color-primary);
+    font-weight: 600;
+    border-bottom-color: var(--color-primary);
+}
+
+.navbar-menu .navbar-login-link {
+    align-self: center;
+    padding: 9px 16px;
+    border: 1px solid var(--color-button);
+    border-radius: var(--radius-button);
+    color: var(--color-button);
+    font-weight: 600;
+}
+
+.navbar-menu .navbar-login-link:hover {
+    background: var(--color-button);
+    color: var(--color-white);
+}
+
+.navbar-menu .navbar-login-link.active {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.navbar-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+/* Tampilan hp */
+@media (max-width: 768px) {
+    .navbar-toggle {
+        display: block;
+    }
+
+    .navbar-menu {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        background: var(--color-white);
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .navbar-menu.open {
+        display: flex;
+    }
+
+    .navbar-menu a {
+        padding: 14px 24px;
+        border-bottom: none;
+    }
+
+    .navbar-menu .navbar-login-link {
+        align-self: stretch;
+        margin: 8px 24px 14px;
+        text-align: center;
+    }
+
+    .navbar-menu a.active {
+        background: var(--color-footer-bg);
+    }
+}

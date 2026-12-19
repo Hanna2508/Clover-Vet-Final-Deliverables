@@ -1,0 +1,101 @@
+no,text,label,source
+1,"Halo Clover Vet, saya ingin konsultasi/booking",booking,UMKM
+2,"Halo dok, jd gmn ini ya dok?",minta_admin,UMKM
+3,"hi siang dok, izin tanya untuk penanganan home visit itu mencakup apa saja ya? Terimakasih🙏",tanya_layanan,UMKM
+4,"ini kira kira estimasi biaya nya berapa ya?",tanya_harga,UMKM
+5,"Rawat inap berapa hari ya kak?",tanya_layanan,UMKM
+6,"Bisa dijemput atau tidak ya kak?",tanya_layanan,UMKM
+7,"nanti dibawakan pet carrier ya kak?",tanya_layanan,UMKM
+8,"Kak, ini bisa saya jenguk ga ya kira2 besok?",tanya_layanan,UMKM
+9,"Mau tanya kak, ini kira kira penyebabnya apa ya kak?",di_luar_konteks,UMKM
+10,"Oh ya kak, saya boleh tau keadaan kucing saya sekarang?, apa sudah makan?",minta_admin,UMKM
+11,"Selamat siang dok, terimakasih atas update nya, berarti kucing saya sudah bisa pipis ya, hanya masih berwarna merah?",minta_admin,UMKM
+12,"Halo, clover vet, saya ingin booking",booking,UMKM
+13,"Apakah boleh minta pricelist nya?",tanya_harga,UMKM
+14,"Apakah malam ini bisa kesana?",tanya_jam_lokasi,UMKM
+15,"Saya beru punya kitten, mau konsul check up",booking,UMKM
+16,"Apakah ada pricelist untuk kucing kak?",tanya_harga,UMKM
+17,"Halo kak, aku mau tanya boleh?",sapaan,UMKM
+18,"Kemarin kucing saya kontrol, tapi sekarang tidak mau makan..",di_luar_konteks,UMKM
+19,"Tindakan yang perlu dilakukan? brp lama dan biaya nya berapa ya kak?",di_luar_konteks,UMKM
+20,"Jeda makan nya berapa lama ya untuk kitten 2 bulan?",di_luar_konteks,UMKM
+21,"Untuk rapid test apakah bisa dilakukan hari ini atau harus booking dlu ya kak?",booking,UMKM
+22,"kak, kalo rapid test bisa homecall tidak kak?",tanya_layanan,UMKM
+23,"Masih susah makan, tidak tertarik wet food, sudah kurus bgt kak..",di_luar_konteks,UMKM
+24,"payment bisa pake apa saja ya kak?",tanya_layanan,UMKM
+25,"Halo kak, kalo house call bisa di reschedule ga ya kak?",booking,UMKM
+26,"Apakah obat nya bisa diantar ke rumah kak?",tanya_layanan,UMKM
+27,"Biaya antibiotik nya berapa ya kak?",tanya_harga,UMKM
+28,"Bisa di transfer atau langsung di klinik ya kak?",tanya_layanan,UMKM
+29,"okee kak saya note, terimakasih banyak kak",sapaan,UMKM
+30,"Baik kak, terimakasih update nya",sapaan,UMKM
+31,"Halo",sapaan,UMKM
+32,"Saya mau info steril kucing betina sudah bisa disteril kah? dan kira kira biaya nya berapa?",tanya_layanan,UMKM
+33,"Untuk biaya rawat inap berapa kah?",tanya_harga,UMKM
+34,"Untuk kuota kalo saya drop besok masih bisa kah?",booking,UMKM
+35,"Boleh saya minta link reservasi nya?",booking,UMKM
+36,"Baik, terimakasih atas perawatan kucing saya..",sapaan,UMKM
+37,"Halo kak, hari ini saya belum dapat kabar kucing saya",minta_admin,UMKM
+38,"saya belum mendapatkan kabar kucing saya..",minta_admin,UMKM
+39,"Halo mau cek kondisi, klo seperti ini apakah sudah aman?",di_luar_konteks,UMKM
+40,"kalo saya kasi bioplacenton apakah aman?",di_luar_konteks,UMKM
+41,"aku mau coba pemeriksaan kucingku",booking,UMKM
+42,"Halo Clover Vet, saya sudah mengisi formulir reservasi atas nama annisa. Mohon dikonfirmasi jadwalnya ya.",minta_admin,UMKM
+43,"apa bisa diantar jemput?",tanya_layanan,UMKM
+44,"kak bisa pake qriskan ya?",tanya_layanan,UMKM
+45,"kak aku boleh tanya dulu ga kak kira2 estimasi biaya penanganannya brp kak",tanya_harga,UMKM
+46,"lalu kira2 apa harus dirawat dok?",di_luar_konteks,UMKM
+47,"kalau untuk bengkaknya apa bisa sembuh dok?",di_luar_konteks,UMKM
+48,"kak kucing saya apa sdh di xray?",minta_admin,UMKM
+49,"kak akbarin ya kalo sudah di xray",minta_admin,UMKM
+50,"Ada dokter kah hari ini?",tanya_layanan,UMKM
+51,"Jam 19.00 ya, daftar utk kucing saya",booking,UMKM
+52,"Ada biaya tambahan utk home visite?",tanya_harga,UMKM
+53,"Dokternya cowok atau cewek ya?",tanya_layanan,UMKM
+54,"Kucing cowok lahir bulan mei, sdh bisa disterilkah?",tanya_layanan,UMKM
+55,"Kami rencana mau inap kucing 1 dan steril jantan 1 di tanggal 7 hari sabtu ya",booking,UMKM
+56,"Ini bisa dijemput kan ya, rumah saya tidak sampai 3 km",tanya_layanan,UMKM
+57,"Vaksin rabies biayanya brp?",tanya_harga,UMKM
+58,"Spiko sdh sadar kah?",minta_admin,UMKM
+59,"Ini ga bisa disc lagi nih?",tanya_harga,UMKM
+60,"Ga ada free grooming nih?",tanya_harga,UMKM
+61,"permisi kaa",sapaan,UMKM
+62,"mau tanya untuk steril kucing kena biaya brpa yaa",tanya_harga,UMKM
+63,"ni kalo reservasinya sekrang untuk awal bulan depan bisa ka?",booking,UMKM
+64,"kaaa pembayaran nya bisa qriss ga ka?, atau hanya tunai saja?",tanya_layanan,UMKM
+65,"kaaa gimanaa keadaan belang sekarang apa dia mau makan makanan basahnya",minta_admin,UMKM
+66,"untuk pembukaan benang jahit kapan ya ka",di_luar_konteks,UMKM
+67,"aku hari inii mau lepas jahitan si belang ya kaaa",booking,UMKM
+68,"pagi",sapaan,UMKM
+69,"Bisa pick up kucing saya ngga?",tanya_layanan,UMKM
+70,"biaya mandiin brp?",tanya_harga,UMKM
+71,"Selamat pagi kak",sapaan,UMKM
+72,"Ini lokasi dimana?",tanya_jam_lokasi,UMKM
+73,"Kak tadi saya ngisi ke klinik jam 12.00 sepertinya nggak keburu saya reschedule jam 13.30 ya kak",booking,UMKM
+74,"Pagi kak gimana kondisi Leon saat ini?",minta_admin,UMKM
+75,"Apakah leon masih dehidrasi?",minta_admin,UMKM
+76,"Boleh tahu sdh berapa biaya hingga saat ini ya kak",tanya_harga,UMKM
+77,"Sampai jam brp batas pengambilan Leon",minta_admin,UMKM
+78,"Halo Clover Vet, saya ingin konsultasi/booking",booking,UMKM
+79,"kak makasih banyak yaa untuk updatenya🤗 semoga anak2ku jauh lebih baik after treatment",sapaan,UMKM
+80,"dok terima kasih atas updatenya🤗 aku hari ini jemput Nino yaaa",minta_admin,UMKM
+81,"baik dok, berarti rinonadyl harus tetap lanjut ya dok?? sama yang kapsul hijau?",di_luar_konteks,UMKM
+82,"kalau yg obat ini dosisnya berapa dok?",di_luar_konteks,UMKM
+83,"terima kasih banyak dokter Indra dan kak admin🥰🙏",sapaan,UMKM
+84,"Sore kk",sapaan,UMKM
+85,"Mau tanya msi da kuota tuk anabul saya untuk tindakan",booking,UMKM
+86,"Msi diskon kan y?",tanya_harga,UMKM
+87,"Malam kk",sapaan,UMKM
+88,"Setlh operasi saya hrs punya kandang sndri y?",tanya_layanan,UMKM
+89,"Bsa d pick up ga?",tanya_layanan,UMKM
+90,"Tuk nginep nya prhari Rp.65,000,-?",tanya_harga,UMKM
+91,"Tuk makan n minum nta ntn gmn kk? Apakah saya prlu siapkan?",di_luar_konteks,UMKM
+92,"Apakah klinik buka hari Minggu?",tanya_jam_lokasi,Sintetis
+93,"Kak, saya mau booking vaksin untuk kucing besok pagi.",booking,Sintetis
+94,"Kalau grooming bisa sekalian potong kukunya juga kak?",tanya_layanan,Sintetis
+95,"Untuk biaya konsultasi dokter berapa ya kak?",tanya_harga,Sintetis
+96,"Halo kak, boleh minta bantuan admin?",minta_admin,Sintetis
+97,"Kucing saya tiba-tiba kejang dan tidak sadarkan diri, harus bagaimana?",darurat,Sintetis
+98,"Terima kasih kak, informasinya sangat membantu.",sapaan,Sintetis
+99,"Apakah alamat kliniknya dekat dengan Pamulang Square?",tanya_jam_lokasi,Sintetis
+100,"Apakah saya boleh memberikan obat manusia untuk kucing saya?",di_luar_konteks,Sintetis

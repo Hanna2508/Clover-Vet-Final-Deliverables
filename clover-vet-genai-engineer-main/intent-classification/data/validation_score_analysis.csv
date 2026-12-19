@@ -1,0 +1,121 @@
+text,actual_intent,predicted_intent,correct,top_intent,top_score,second_intent,second_score,score_margin
+"terima kasih kak, informasinya sangat membantu.",sapaan,sapaan,True,sapaan,1.015633755320902,tanya_harga,-0.9546135862086642,1.9702473415295663
+"please tolong, kucing saya kena cakar luka dalam di mata dan berdarah",darurat,darurat,True,darurat,1.304351589559802,di_luar_konteks,-0.7581750332059061,2.062526622765708
+"kucing saya tenggelam di kolam, baru diangkat dan tidak bergerak",darurat,darurat,True,darurat,0.8587006017736515,di_luar_konteks,-0.7409652569591685,1.5996658587328199
+siang,sapaan,sapaan,True,sapaan,0.4321524043192193,darurat,-0.7794724495928077,1.211624853912027
+saya mau pesan slot periksa buat kelinci saya hari rabu,booking,booking,True,booking,0.7174497346876456,minta_admin,-0.6326464924647552,1.3500962271524009
+setlh operasi saya hrs punya kandang sndri y?,tanya_layanan,tanya_layanan,True,tanya_layanan,-0.5727268169686104,minta_admin,-0.6123277993141649,0.039600982345554536
+"masih susah makan, tidak tertarik wet food, sudah kurus banget kak..",di_luar_konteks,di_luar_konteks,True,di_luar_konteks,-0.08236492646306626,minta_admin,-0.5369869067522192,0.4546219802891529
+admin ada tidak? mau tanya hal yang cukup panjang jadi lebih enak ngobrol langsung,minta_admin,minta_admin,True,minta_admin,0.2125520733727767,di_luar_konteks,-0.527048645823754,0.7396007191965307
+sore kk,sapaan,sapaan,True,sapaan,0.6235575522216527,booking,-0.6533353051044444,1.276892857326097
+ada biaya tambahan kalau hewan saya perlu dibius?,tanya_harga,tanya_harga,True,tanya_harga,0.3926359217134998,di_luar_konteks,-0.45068595272538375,0.8433218744388835
+apakah klinik beroperasi pada hari rabu?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.7422521750399523,tanya_layanan,-0.672072403984169,1.4143245790241212
+apakah boleh minta pricelist nya?,tanya_harga,tanya_harga,True,tanya_harga,-0.0758400467450483,di_luar_konteks,-0.5600165537070778,0.4841765069620295
+biaya rawat inap untuk anjing dan kucing apakah sama?,tanya_harga,tanya_harga,True,tanya_harga,0.32769876082619276,tanya_layanan,-0.32274244982120925,0.650441210647402
+total biaya perawatannya kira-kira berapa ya kalau cuma kontrol dan obat?,tanya_harga,tanya_harga,True,tanya_harga,1.1676626453064627,di_luar_konteks,-0.3223735980579152,1.490036243364378
+"mohon bantuan darurat, anjing saya mengalami pendarahan hebat di kaki setelah terkena pecahan kaca",darurat,darurat,True,darurat,0.5449353244575524,minta_admin,-0.5725254389630511,1.1174607634206035
+"kalau habis steril perlu pakai kerah elizabeth tidak kak, dari klinik dikasih?",tanya_layanan,di_luar_konteks,False,di_luar_konteks,-0.12379637822329725,tanya_layanan,-0.26054086109537733,0.13674448287208008
+"mau tanya jam operasional, kalau dipersingkat tolong dikabari ya",tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.2746683182183559,minta_admin,-0.297580247086211,0.5722485653045669
+"kak mau tanya dulu, estimasi biaya penanganan kucing yang mencret2 itu kisaran berapa?",tanya_harga,tanya_harga,True,tanya_harga,0.8140444808929503,minta_admin,-0.7467041125652152,1.5607485934581655
+bisa minta nomor whatsapp admin yang bisa dihubungi langsung?,minta_admin,minta_admin,True,minta_admin,0.34575266460270904,tanya_layanan,-0.33003143669651247,0.6757841012992215
+apakah ada layanan mandi anti jamur untuk kucing?,tanya_layanan,tanya_layanan,True,tanya_layanan,0.5659198777418337,tanya_harga,-0.5135018560711632,1.079421733812997
+saya mau batalkan reservasi atas nama saya untuk hari kamis,booking,booking,True,booking,1.3018648213732318,minta_admin,-0.683276400755083,1.985141222128315
+"rumah saya di bogor, kira-kira klinik ada dimana dari situ ya?",tanya_jam_lokasi,tanya_layanan,False,tanya_layanan,-0.1381150438325225,tanya_jam_lokasi,-0.14730777304495224,0.009192729212429751
+"maaf kak, saya terlambat ke klinik. boleh digeser jadwalnya ke jam berikutnya?",booking,tanya_jam_lokasi,False,tanya_jam_lokasi,0.2763562100891578,minta_admin,-0.43033412487584,0.7066903349649978
+biaya grooming kucing persia berapa ya?,tanya_harga,tanya_harga,True,tanya_harga,1.779393404746231,di_luar_konteks,-0.8817330741873082,2.6611264789335394
+ada layanan service ac tidak di sini?,di_luar_konteks,tanya_layanan,False,tanya_layanan,0.9486817662298344,di_luar_konteks,-0.6926675225617484,1.6413492887915826
+jam praktik minggu ini ada yang berubah tidak kak?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.47015861845756557,tanya_layanan,-0.767351230992317,1.2375098494498826
+"kak, saya sudah transfer tadi. tolong admin dicek ya",minta_admin,minta_admin,True,minta_admin,1.522158722759333,sapaan,-0.9692166946752692,2.491375417434602
+"kalau kucing saya habis makan sesuatu dan lemas, saya harus kasih obat apa dulu di rumah?",di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.3089015255186799,darurat,-0.23052869794036984,0.5394302234590498
+"wassalam kak, terima kasih ya",sapaan,sapaan,True,sapaan,1.430921392300184,tanya_jam_lokasi,-1.028584739437558,2.459506131737742
+mau reservasi vaksin kucing besok jam 10 bisa kak?,booking,booking,True,booking,0.8527130493801989,tanya_layanan,-0.7275050525450838,1.5802181019252828
+boleh tahu kisaran harga untuk tindakan cabut gigi?,tanya_harga,tanya_layanan,False,tanya_layanan,0.3255713907402673,tanya_harga,-0.43423551430922497,0.7598069050494922
+"booking ya min, nama kucingnya mochi, besok jam 9",booking,booking,True,booking,0.7414488045445571,tanya_jam_lokasi,-0.4818688008318099,1.223317605376367
+siapa presiden pertama indonesia?,di_luar_konteks,sapaan,False,sapaan,-0.22314561146284567,tanya_layanan,-0.669773267422889,0.44662765596004333
+"saya mau menyampaikan masukan ke pihak manajemen klinik, bisa dihubungkan?",minta_admin,minta_admin,True,minta_admin,0.06256035756472778,booking,-0.21710310555699497,0.27966346312172274
+"tolong banget, kelinci saya mendadak miring tidak bisa berdiri dan matanya bergerak2 aneh",darurat,darurat,True,darurat,0.7086596108486775,tanya_layanan,-0.7250212026536694,1.4336808135023469
+biayanya sudah termasuk obat pulang atau obat bayar lagi?,tanya_harga,tanya_harga,True,tanya_harga,0.27054284906036596,tanya_layanan,-0.6780878230059602,0.9486306720663261
+apakah saya boleh memberikan obat manusia untuk kucing saya?,di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.5861165747722173,booking,-0.5252650433886374,1.1113816181608547
+"saya panik, kucing saya darahnya tidak berhenti keluar dari kuku yang patah",darurat,darurat,True,darurat,0.15173290019906194,di_luar_konteks,-0.4552226158590954,0.6069555160581573
+"selamat malam kak, semoga masih bisa dibalas yaa",sapaan,sapaan,True,sapaan,0.8972257107248521,tanya_layanan,-0.5940602002041736,1.4912859109290257
+boleh minta rincian biaya setelah selesai tindakan?,tanya_harga,tanya_harga,True,tanya_harga,-0.10074393191470021,minta_admin,-0.48401542674670894,0.38327149483200873
+"saya telah mengisi form reservasi, namun ingin mengubah nama hewan di jadwalnya",booking,booking,True,booking,0.18396687648395837,minta_admin,-0.4785728865216961,0.6625397630056544
+"baik dok, saya mengerti. terima kasih banyak",sapaan,sapaan,True,sapaan,1.427140900337145,di_luar_konteks,-0.5912079744688093,2.0183488748059544
+"tolong! anjing saya menelan pil obat tidur milik saya, sekarang sempoyongan dan sulit dibangunkan",darurat,darurat,True,darurat,0.9245977300571001,di_luar_konteks,-0.40658262096104414,1.3311803510181441
+"reservasi untuk 2 anjing hari sabtu jam 9 ya kak, atas nama bapak dimas",booking,booking,True,booking,0.8462711684154154,tanya_jam_lokasi,-0.5193180813205072,1.3655892497359226
+mohon dibantu admin untuk cek apakah pembayaran saya sudah masuk,minta_admin,minta_admin,True,minta_admin,0.9120941872913636,tanya_jam_lokasi,-0.7247662768723108,1.6368604641636744
+aku mau coba pemeriksaan kucingku,booking,booking,True,booking,-0.04777223677899023,minta_admin,-0.5131641363737666,0.46539189959477634
+ok kak thanks banget,sapaan,sapaan,True,sapaan,-0.0959349894300831,darurat,-0.4316056042400559,0.3356706148099728
+"terima kasih banyak atas waktunya, selamat beristirahat kak",sapaan,sapaan,True,sapaan,2.1560762320388798,tanya_harga,-1.1127270754486058,3.2688033074874854
+"kak minjem uang dong 50 ribu, mendesak",di_luar_konteks,sapaan,False,sapaan,-0.28943332872881355,minta_admin,-0.5213310517649039,0.23189772303609035
+tarif visit dokter ke rumah untuk wilayah yang agak jauh gimana?,tanya_harga,tanya_harga,True,tanya_harga,-0.218985112016567,tanya_layanan,-0.2730428624787711,0.05405775046220407
+"kak admin, bisa tolong dicek status rawat inap kucing saya?",minta_admin,minta_admin,True,minta_admin,0.6706839873108624,tanya_layanan,-0.35317165584093546,1.0238556431517978
+share lokasi dong kak biar tidak nyasar,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.3214763283071319,tanya_harga,-0.694913788670917,1.016390116978049
+dok terima kasih atas updatenya🤗 aku hari ini jemput nino yaaa,minta_admin,sapaan,False,sapaan,0.685293904623015,booking,-0.3929973426316117,1.0782912472546267
+"kak, kondisi pasien saya yang di rawat bagaimana ya? kok tidak ada kabar",minta_admin,minta_admin,True,minta_admin,0.6485942352928221,tanya_jam_lokasi,-0.7211212625688572,1.3697154978616792
+"kucing betina saya prolaps, ada daging merah keluar dari belakang tubuhnya",darurat,darurat,True,darurat,-0.017114845236277154,tanya_layanan,-0.3728644368643692,0.35574959162809205
+"min kucingku muntah-muntah terus dan matanya melotot tidak fokus, tolong",darurat,darurat,True,darurat,0.37829695221484105,minta_admin,-0.5770651884699832,0.9553621406848243
+dokter hewannya ada yang perempuan tidak ya kak? cuma nanya aja,tanya_layanan,tanya_layanan,True,tanya_layanan,-0.18285979128220675,di_luar_konteks,-0.4774700654721424,0.29461027418993563
+"oke deh kak noted, thank you ya",sapaan,sapaan,True,sapaan,0.295259910197442,booking,-0.8470754047172958,1.142335314914738
+"kucing saya makan lily, sekarang mulai muntah dan lemas. mohon saran segera",darurat,darurat,True,darurat,1.074910211914915,minta_admin,-0.6764739494367513,1.7513841613516663
+boleh tahu layanan apa saja yang tersedia di clover vet?,tanya_layanan,tanya_layanan,True,tanya_layanan,1.0122717395411154,sapaan,-0.7278465928078726,1.740118332348988
+jeda makan nya berapa lama ya untuk kitten 2 bulan?,di_luar_konteks,tanya_layanan,False,tanya_layanan,-0.16451041732871785,di_luar_konteks,-0.383048536489236,0.21853811916051813
+terima kasih banyak ya kak atas bantuannya,sapaan,sapaan,True,sapaan,1.2472694273729896,booking,-0.7846611318470877,2.0319305592200774
+kira-kira kalau saya datang malam ini kliniknya masih menerima pasien?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,-0.1679514868324563,di_luar_konteks,-0.33202695694344725,0.16407547011099094
+apa bisa diantar jemput?,tanya_layanan,tanya_layanan,True,tanya_layanan,0.6647447942615528,di_luar_konteks,-0.7519807871828788,1.4167255814444315
+dosis obat cacing untuk kucing 3 kg itu berapa ya?,di_luar_konteks,tanya_harga,False,tanya_harga,0.5441882655785051,di_luar_konteks,0.14886907931582516,0.3953191862626799
+nanti makan minum kucing selama rawat inap saya perlu siapin sendiri tidak?,tanya_layanan,di_luar_konteks,False,di_luar_konteks,0.23883267292936872,tanya_layanan,-0.0974377585631524,0.3362704314925211
+bisa steril kucing yang masih umur 5 bulan tidak ya kak?,tanya_layanan,tanya_layanan,True,tanya_layanan,0.4171079961560844,booking,-0.5554772417729464,0.9725852379290308
+apakah malam ini bisa kesana?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,-0.05547611658056606,tanya_layanan,-0.5562013895150504,0.5007252729344843
+"kak, apakah hewan saya masih harus dirawat atau bisa pulang hari ini? mohon info dari dokter",minta_admin,tanya_layanan,False,tanya_layanan,-0.08502128263687492,tanya_jam_lokasi,-0.6491706105739258,0.5641493279370509
+"anabul aku keracunan makanan, muntah muntah terus dan gemetar",darurat,darurat,True,darurat,0.7349486986564128,sapaan,-0.7182828407442982,1.453231539400711
+apakah mudah ditemukan lokasinya dari jalan utama?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.05418571732699706,darurat,-0.5038233107783813,0.5580090281053783
+apakah bisa membawa hewan peliharaan tanpa janji terlebih dulu?,tanya_layanan,tanya_layanan,True,tanya_layanan,0.655671312827226,booking,-0.7228360297807936,1.3785073426080197
+apakah klinik menyediakan layanan cek kehamilan dan persalinan kucing?,tanya_layanan,tanya_layanan,True,tanya_layanan,0.7750555375363304,tanya_jam_lokasi,-0.496429154502873,1.2714846920392033
+ini klinik masih di lokasi yang sama kak? saya dengar pindah,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.09464725977984179,minta_admin,-0.6687058115809345,0.7633530713607762
+"kak, tolong slot kosong terdekat untuk periksa kucing saya, saya mau langsung booking",booking,booking,True,booking,0.8517331204528011,minta_admin,-0.15566816007467466,1.0074012805274757
+rekomendasi restoran enak di sekitar sini dong,di_luar_konteks,di_luar_konteks,True,di_luar_konteks,-0.23738360068126185,sapaan,-0.4003336371710927,0.16295003648983086
+apakah obat cacing untuk anak kucing boleh diberikan saat perutnya kosong?,di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.2501039144428069,darurat,-0.6370325329180844,0.8871364473608913
+"hello, good morning",sapaan,sapaan,True,sapaan,-0.5597115791637571,tanya_harga,-0.6888070445823504,0.1290954654185933
+"kak, saya mau atur jadwal kontrol lanjutan untuk kucing saya minggu ini",booking,booking,True,booking,1.3187579056081251,di_luar_konteks,-0.5991351431331651,1.9178930487412902
+"maaf, dari kemarin saya chat tapi belum dibalas. mohon admin segera menghubungi saya",minta_admin,minta_admin,True,minta_admin,0.5980710947048188,darurat,-0.6571031593800302,1.255174254084849
+tempatnya yang ada papan namanya itu bukan ya kak?,tanya_jam_lokasi,di_luar_konteks,False,di_luar_konteks,-0.16666976336028094,tanya_layanan,-0.3146516088436567,0.14798184548337578
+"saya sudah booking tadi pagi, bisa tolong diganti jam 3 sore?",booking,booking,True,booking,0.3207012521969135,minta_admin,0.2174849520756713,0.10321630012124217
+"min, bisa telepon saya tidak? ada yang mau saya tanyakan langsung",minta_admin,minta_admin,True,minta_admin,0.5209207611033247,tanya_layanan,-0.6669759443130566,1.1878967054163814
+kalau mau konsul sama dokter apakah harus bawa hewannya langsung?,tanya_layanan,tanya_layanan,True,tanya_layanan,-0.25891079950043494,tanya_harga,-0.43493512600391643,0.1760243265034815
+"pengen jadwalin ulang vaksin kitten saya, yang minggu lalu kelewat",booking,booking,True,booking,0.15877988085050898,tanya_layanan,-0.786585043505232,0.9453649243557409
+"kok kucing saya napasnya agak berisik pas tidur ya, itu normal atau tanda penyakit tertentu?",di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.24689270306962396,tanya_layanan,-0.6223351652823884,0.8692278683520124
+apakah aman kalau saya kasih paracetamol ke anjing saya yang demam?,di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.8612456605217297,minta_admin,-0.552056224138277,1.4133018846600067
+"kucing kami terkena listrik, kini diam saja tidak merespon",darurat,darurat,True,darurat,0.17662260037187894,tanya_layanan,-0.5081529237044354,0.6847755240763144
+saya mau tahu sudah ada update untuk kucing saya?,minta_admin,minta_admin,True,minta_admin,0.05768878559235613,booking,-0.09108817322628127,0.1487769588186374
+apa ada biaya tambahan di luar tindakan seperti biaya administrasi?,tanya_harga,tanya_harga,True,tanya_harga,0.7284138440305767,tanya_layanan,-0.3790625771484354,1.1074764211790122
+apa dokter bisa kasih kabar tiap hari soal perkembangan anjing saya?,minta_admin,minta_admin,True,minta_admin,0.0042545902657894485,di_luar_konteks,-0.5117217101100906,0.51597630037588
+nama jalan nya apa ya kak? saya mau minta ojol anterin,tanya_jam_lokasi,booking,False,booking,-0.12187399387650166,tanya_jam_lokasi,-0.36185388539496466,0.239979891518463
+"hi siang dok, izin tanya untuk penanganan home visit itu mencakup apa saja ya? terimakasi🙏",tanya_layanan,sapaan,False,sapaan,-0.15151866392121333,tanya_layanan,-0.3343513673936401,0.18283270347242675
+"saya mau mengajukan appointment untuk cek kondisi luka kucing saya, bisa hari ini?",booking,booking,True,booking,0.683099433150427,minta_admin,-0.04444838215042035,0.7275478153008473
+ada biaya tambahan untuk home visite?,tanya_harga,tanya_harga,True,tanya_harga,1.0554889223983694,booking,-0.45326474655518273,1.5087536689535521
+"luka kucing saya boleh dioles salep luka untuk manusia tidak, aman tidak?",di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.3496699789152323,tanya_harga,-0.6681577372165953,1.0178277161318277
+untuk pembukaan benang jahit kapan ya ka,di_luar_konteks,booking,False,booking,-0.1871898892017282,tanya_harga,-0.5400687101535567,0.35287882095182854
+apakah luka jahitan kucing saya yang agak bengkak dan merah ini normal atau infeksi?,di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.006992421177272834,minta_admin,-0.3642280768377294,0.37122049801500223
+kak apakah hasil rontgen kucing saya sudah keluar?,minta_admin,minta_admin,True,minta_admin,0.4320412623618052,di_luar_konteks,-0.6305816495053883,1.0626229118671935
+hallooo kakak admin yang baik hati 😁,sapaan,minta_admin,False,minta_admin,0.0856467752563127,sapaan,-0.09373374277406599,0.1793805180303787
+kalau dari stasiun terdekat naik apa ya kak ke klinik?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.6207277298828492,di_luar_konteks,-0.2141477666682915,0.8348754965511407
+"kalau saya mau konsultasi tentang makanan kucing, apakah dokter di sana melayani itu?",tanya_layanan,tanya_layanan,True,tanya_layanan,0.08095226835059444,booking,-0.6448491536321331,0.7258014219827276
+rawat inap disini 24 jam dipantau dokter atau gimana kak?,tanya_layanan,tanya_layanan,True,tanya_layanan,0.14993825328860844,tanya_jam_lokasi,-0.5923826129530456,0.742320866241654
+permisi kaa,sapaan,sapaan,True,sapaan,0.4272183939647328,darurat,-0.7489186591667725,1.1761370531315052
+ada promo bulan ini tidak?,tanya_harga,tanya_harga,True,tanya_harga,0.10366148883831627,tanya_jam_lokasi,-0.6187661000559852,0.7224275888943015
+"kucing saya tiba-tiba kejang dan tidak sadarkan diri, harus bagaimana?",darurat,darurat,True,darurat,0.7733154222957556,di_luar_konteks,-0.7627078337463062,1.536023256042062
+"setelah operasi steril, apakah saya boleh kasih obat pereda nyeri sendiri kalau dia merintih?",di_luar_konteks,di_luar_konteks,True,di_luar_konteks,0.2743979282055281,tanya_harga,-0.662022014742976,0.9364199429485041
+"gimana ya kak, buat hewan yang habis operasi, ada layanan kontrol gratis tidak?",tanya_layanan,tanya_layanan,True,tanya_layanan,0.6068686578655427,booking,-0.6442355306409757,1.2511041885065184
+kucingku gabisa pipis dari kemarin dan sekarang teriak2 kesakitan,darurat,darurat,True,darurat,0.45458512065185797,minta_admin,-0.5395832041522773,0.9941683248041353
+kami rencana mau inap kucing 1 dan steril jantan 1 di tanggal 7 hari sabtu ya,booking,booking,True,booking,-0.13838326129752798,tanya_layanan,-0.4192070788690702,0.28082381757154223
+ada patokan atau landmark dekat klinik tidak kak?,tanya_jam_lokasi,tanya_jam_lokasi,True,tanya_jam_lokasi,0.5859296114029321,tanya_layanan,-0.00013031188998091636,0.586059923292913
+"estimasi biaya operasi patah tulang anjing, minimal berapa?",tanya_harga,tanya_harga,True,tanya_harga,1.117511944892146,darurat,-0.5534391936621093,1.6709511385542553
+mksh kak,sapaan,sapaan,True,sapaan,0.9061685387387103,minta_admin,-0.4736319034200187,1.379800442158729
+tindakan usg buat kucing saya sudah dilakukan belum ya?,minta_admin,minta_admin,True,minta_admin,0.5394477376648078,tanya_layanan,-0.27870554506478307,0.8181532827295909
+"oke kak siap, terima kasih infonya",sapaan,sapaan,True,sapaan,0.9038229557964658,booking,-0.9391522439842958,1.8429751997807615
+besok minggu dokter ada tidak kak? saya kayanya bisa dateng sore,tanya_jam_lokasi,booking,False,booking,-0.22808824602442757,tanya_jam_lokasi,-0.403862854726323,0.17577460870189543
+"anjing saya mendadak pincang, menangis, dan kakinya membengkak besar setelah terjatuh",darurat,darurat,True,darurat,0.6345449513011839,di_luar_konteks,-0.3502435745417021,0.984788525842886
+kak bisa pake qriskan ya?,tanya_layanan,tanya_layanan,True,tanya_layanan,-0.1444330948171355,sapaan,-0.6623838259511016,0.5179507311339661
+"kapan jadwal yang kosong, saya mau pesan buat vaksin rabies anjing",booking,booking,True,booking,0.5722803107572161,tanya_layanan,-0.6659570380624826,1.2382373488196987
+berapaan kak kalau steril kucing jantan?,tanya_harga,tanya_harga,True,tanya_harga,-0.10214877544238044,tanya_layanan,-0.2888429340257026,0.18669415858332217

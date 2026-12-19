@@ -1,0 +1,84 @@
+@import './variables.css';
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--fs-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.layout main {
+    flex: 1;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--color-button);
+    color: var(--color-button-text);
+    font-size: var(--fs-button);
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: var(--radius-button);
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: var(--color-primary);
+}
+
+/* ===== UJMUM ===== */
+.section {
+    padding: 64px 0;
+}
+
+.section-title {
+    font-size: var(--fs-section-title);
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    margin-bottom: 32px;
+}

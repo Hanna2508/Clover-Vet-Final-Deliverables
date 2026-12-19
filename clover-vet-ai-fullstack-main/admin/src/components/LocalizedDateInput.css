@@ -1,0 +1,41 @@
+.localized-date-input {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 7px;
+    color: #6b7280;
+}
+
+.localized-date-display {
+    min-width: 0;
+    flex: 1;
+    color: #374151;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.localized-date-input.is-empty .localized-date-display {
+    color: #9ca3af;
+}
+
+.localized-date-input > input[type="date"] {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: transparent;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.localized-date-input:focus-within {
+    border-color: #3b6249;
+    box-shadow: 0 0 0 2px rgb(59 98 73 / 10%);
+}

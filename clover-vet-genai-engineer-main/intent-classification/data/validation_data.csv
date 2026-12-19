@@ -1,0 +1,121 @@
+text,intent
+"terima kasih kak, informasinya sangat membantu.",sapaan
+"please tolong, kucing saya kena cakar luka dalam di mata dan berdarah",darurat
+"kucing saya tenggelam di kolam, baru diangkat dan tidak bergerak",darurat
+siang,sapaan
+saya mau pesan slot periksa buat kelinci saya hari rabu,booking
+setlh operasi saya hrs punya kandang sndri y?,tanya_layanan
+"masih susah makan, tidak tertarik wet food, sudah kurus banget kak..",di_luar_konteks
+admin ada tidak? mau tanya hal yang cukup panjang jadi lebih enak ngobrol langsung,minta_admin
+sore kk,sapaan
+ada biaya tambahan kalau hewan saya perlu dibius?,tanya_harga
+apakah klinik beroperasi pada hari rabu?,tanya_jam_lokasi
+apakah boleh minta pricelist nya?,tanya_harga
+biaya rawat inap untuk anjing dan kucing apakah sama?,tanya_harga
+total biaya perawatannya kira-kira berapa ya kalau cuma kontrol dan obat?,tanya_harga
+"mohon bantuan darurat, anjing saya mengalami pendarahan hebat di kaki setelah terkena pecahan kaca",darurat
+"kalau habis steril perlu pakai kerah elizabeth tidak kak, dari klinik dikasih?",tanya_layanan
+"mau tanya jam operasional, kalau dipersingkat tolong dikabari ya",tanya_jam_lokasi
+"kak mau tanya dulu, estimasi biaya penanganan kucing yang mencret2 itu kisaran berapa?",tanya_harga
+bisa minta nomor whatsapp admin yang bisa dihubungi langsung?,minta_admin
+apakah ada layanan mandi anti jamur untuk kucing?,tanya_layanan
+saya mau batalkan reservasi atas nama saya untuk hari kamis,booking
+"rumah saya di bogor, kira-kira klinik ada dimana dari situ ya?",tanya_jam_lokasi
+"maaf kak, saya terlambat ke klinik. boleh digeser jadwalnya ke jam berikutnya?",booking
+biaya grooming kucing persia berapa ya?,tanya_harga
+ada layanan service ac tidak di sini?,di_luar_konteks
+jam praktik minggu ini ada yang berubah tidak kak?,tanya_jam_lokasi
+"kak, saya sudah transfer tadi. tolong admin dicek ya",minta_admin
+"kalau kucing saya habis makan sesuatu dan lemas, saya harus kasih obat apa dulu di rumah?",di_luar_konteks
+"wassalam kak, terima kasih ya",sapaan
+mau reservasi vaksin kucing besok jam 10 bisa kak?,booking
+boleh tahu kisaran harga untuk tindakan cabut gigi?,tanya_harga
+"booking ya min, nama kucingnya mochi, besok jam 9",booking
+siapa presiden pertama indonesia?,di_luar_konteks
+"saya mau menyampaikan masukan ke pihak manajemen klinik, bisa dihubungkan?",minta_admin
+"tolong banget, kelinci saya mendadak miring tidak bisa berdiri dan matanya bergerak2 aneh",darurat
+biayanya sudah termasuk obat pulang atau obat bayar lagi?,tanya_harga
+apakah saya boleh memberikan obat manusia untuk kucing saya?,di_luar_konteks
+"saya panik, kucing saya darahnya tidak berhenti keluar dari kuku yang patah",darurat
+"selamat malam kak, semoga masih bisa dibalas yaa",sapaan
+boleh minta rincian biaya setelah selesai tindakan?,tanya_harga
+"saya telah mengisi form reservasi, namun ingin mengubah nama hewan di jadwalnya",booking
+"baik dok, saya mengerti. terima kasih banyak",sapaan
+"tolong! anjing saya menelan pil obat tidur milik saya, sekarang sempoyongan dan sulit dibangunkan",darurat
+"reservasi untuk 2 anjing hari sabtu jam 9 ya kak, atas nama bapak dimas",booking
+mohon dibantu admin untuk cek apakah pembayaran saya sudah masuk,minta_admin
+aku mau coba pemeriksaan kucingku,booking
+ok kak thanks banget,sapaan
+"terima kasih banyak atas waktunya, selamat beristirahat kak",sapaan
+"kak minjem uang dong 50 ribu, mendesak",di_luar_konteks
+tarif visit dokter ke rumah untuk wilayah yang agak jauh gimana?,tanya_harga
+"kak admin, bisa tolong dicek status rawat inap kucing saya?",minta_admin
+share lokasi dong kak biar tidak nyasar,tanya_jam_lokasi
+dok terima kasih atas updatenya🤗 aku hari ini jemput nino yaaa,minta_admin
+"kak, kondisi pasien saya yang di rawat bagaimana ya? kok tidak ada kabar",minta_admin
+"kucing betina saya prolaps, ada daging merah keluar dari belakang tubuhnya",darurat
+"min kucingku muntah-muntah terus dan matanya melotot tidak fokus, tolong",darurat
+dokter hewannya ada yang perempuan tidak ya kak? cuma nanya aja,tanya_layanan
+"oke deh kak noted, thank you ya",sapaan
+"kucing saya makan lily, sekarang mulai muntah dan lemas. mohon saran segera",darurat
+boleh tahu layanan apa saja yang tersedia di clover vet?,tanya_layanan
+jeda makan nya berapa lama ya untuk kitten 2 bulan?,di_luar_konteks
+terima kasih banyak ya kak atas bantuannya,sapaan
+kira-kira kalau saya datang malam ini kliniknya masih menerima pasien?,tanya_jam_lokasi
+apa bisa diantar jemput?,tanya_layanan
+dosis obat cacing untuk kucing 3 kg itu berapa ya?,di_luar_konteks
+nanti makan minum kucing selama rawat inap saya perlu siapin sendiri tidak?,tanya_layanan
+bisa steril kucing yang masih umur 5 bulan tidak ya kak?,tanya_layanan
+apakah malam ini bisa kesana?,tanya_jam_lokasi
+"kak, apakah hewan saya masih harus dirawat atau bisa pulang hari ini? mohon info dari dokter",minta_admin
+"anabul aku keracunan makanan, muntah muntah terus dan gemetar",darurat
+apakah mudah ditemukan lokasinya dari jalan utama?,tanya_jam_lokasi
+apakah bisa membawa hewan peliharaan tanpa janji terlebih dulu?,tanya_layanan
+apakah klinik menyediakan layanan cek kehamilan dan persalinan kucing?,tanya_layanan
+ini klinik masih di lokasi yang sama kak? saya dengar pindah,tanya_jam_lokasi
+"kak, tolong slot kosong terdekat untuk periksa kucing saya, saya mau langsung booking",booking
+rekomendasi restoran enak di sekitar sini dong,di_luar_konteks
+apakah obat cacing untuk anak kucing boleh diberikan saat perutnya kosong?,di_luar_konteks
+"hello, good morning",sapaan
+"kak, saya mau atur jadwal kontrol lanjutan untuk kucing saya minggu ini",booking
+"maaf, dari kemarin saya chat tapi belum dibalas. mohon admin segera menghubungi saya",minta_admin
+tempatnya yang ada papan namanya itu bukan ya kak?,tanya_jam_lokasi
+"saya sudah booking tadi pagi, bisa tolong diganti jam 3 sore?",booking
+"min, bisa telepon saya tidak? ada yang mau saya tanyakan langsung",minta_admin
+kalau mau konsul sama dokter apakah harus bawa hewannya langsung?,tanya_layanan
+"pengen jadwalin ulang vaksin kitten saya, yang minggu lalu kelewat",booking
+"kok kucing saya napasnya agak berisik pas tidur ya, itu normal atau tanda penyakit tertentu?",di_luar_konteks
+apakah aman kalau saya kasih paracetamol ke anjing saya yang demam?,di_luar_konteks
+"kucing kami terkena listrik, kini diam saja tidak merespon",darurat
+saya mau tahu sudah ada update untuk kucing saya?,minta_admin
+apa ada biaya tambahan di luar tindakan seperti biaya administrasi?,tanya_harga
+apa dokter bisa kasih kabar tiap hari soal perkembangan anjing saya?,minta_admin
+nama jalan nya apa ya kak? saya mau minta ojol anterin,tanya_jam_lokasi
+"hi siang dok, izin tanya untuk penanganan home visit itu mencakup apa saja ya? terimakasi🙏",tanya_layanan
+"saya mau mengajukan appointment untuk cek kondisi luka kucing saya, bisa hari ini?",booking
+ada biaya tambahan untuk home visite?,tanya_harga
+"luka kucing saya boleh dioles salep luka untuk manusia tidak, aman tidak?",di_luar_konteks
+untuk pembukaan benang jahit kapan ya ka,di_luar_konteks
+apakah luka jahitan kucing saya yang agak bengkak dan merah ini normal atau infeksi?,di_luar_konteks
+kak apakah hasil rontgen kucing saya sudah keluar?,minta_admin
+hallooo kakak admin yang baik hati 😁,sapaan
+kalau dari stasiun terdekat naik apa ya kak ke klinik?,tanya_jam_lokasi
+"kalau saya mau konsultasi tentang makanan kucing, apakah dokter di sana melayani itu?",tanya_layanan
+rawat inap disini 24 jam dipantau dokter atau gimana kak?,tanya_layanan
+permisi kaa,sapaan
+ada promo bulan ini tidak?,tanya_harga
+"kucing saya tiba-tiba kejang dan tidak sadarkan diri, harus bagaimana?",darurat
+"setelah operasi steril, apakah saya boleh kasih obat pereda nyeri sendiri kalau dia merintih?",di_luar_konteks
+"gimana ya kak, buat hewan yang habis operasi, ada layanan kontrol gratis tidak?",tanya_layanan
+kucingku gabisa pipis dari kemarin dan sekarang teriak2 kesakitan,darurat
+kami rencana mau inap kucing 1 dan steril jantan 1 di tanggal 7 hari sabtu ya,booking
+ada patokan atau landmark dekat klinik tidak kak?,tanya_jam_lokasi
+"estimasi biaya operasi patah tulang anjing, minimal berapa?",tanya_harga
+mksh kak,sapaan
+tindakan usg buat kucing saya sudah dilakukan belum ya?,minta_admin
+"oke kak siap, terima kasih infonya",sapaan
+besok minggu dokter ada tidak kak? saya kayanya bisa dateng sore,tanya_jam_lokasi
+"anjing saya mendadak pincang, menangis, dan kakinya membengkak besar setelah terjatuh",darurat
+kak bisa pake qriskan ya?,tanya_layanan
+"kapan jadwal yang kosong, saya mau pesan buat vaksin rabies anjing",booking
+berapaan kak kalau steril kucing jantan?,tanya_harga

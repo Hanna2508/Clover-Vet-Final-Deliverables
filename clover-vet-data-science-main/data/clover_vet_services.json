@@ -1,0 +1,836 @@
+{
+  "business": "Clover Vet Pamulang",
+  "clinic_info": {
+    "name": "Klinik Hewan Clover Vet Pamulang",
+    "address": "Jalan Pondok Cabe Raya No. 71 G, Pondok Cabe Udik, Pamulang, Tangerang Selatan",
+    "whatsapp": "08131482068",
+    "instagram": "@clover.vet",
+    "service_highlights": [
+      "Vaksinasi & Pengobatan",
+      "Operasi Mayor & Minor",
+      "Steril Kucing & Anjing",
+      "Cek Laboratorium",
+      "Rawat Inap",
+      "Pet Hotel",
+      "Dental Scaling",
+      "House Call",
+      "Grooming",
+      "Antar Jemput"
+    ],
+    "tagline": "Care with heart, Heal with trust",
+    "grand_opening_date": "2026-10-01"
+  },
+  "currency": "IDR",
+  "last_reviewed": "2026-12-15",
+  "data_usage": {
+    "other_animals": "Gunakan label spesies 'lainnya' untuk hewan selain kucing dan anjing hanya pada layanan yang memang bersifat umum. Jangan menganggap layanan khusus kucing/anjing otomatis tersedia untuk spesies lain.",
+    "chatbot_rule": "Jika harga tidak tersedia, status perlu_konfirmasi, atau layanan memerlukan penilaian dokter, jangan menebak. Sampaikan bahwa pemilik perlu mengonfirmasi ke admin Clover Vet.",
+    "price_note": "Harga dalam rupiah dan dapat berubah sewaktu-waktu. Biaya obat atau tindakan tambahan dapat menyesuaikan kondisi hewan."
+  },
+  "promotions": [
+    {
+      "name": "Potongan Rp50.000 untuk Tindakan & Pengobatan",
+      "discount_amount": 50000,
+      "scope": [
+        "Pemeriksaan dan Pengobatan",
+        "Tindakan Medis",
+        "Perawatan Lanjutan"
+      ],
+      "applicable_to": [
+        "Semua tindakan & pengobatan",
+        "Semua jenis hewan peliharaan",
+        "Seluruh layanan Clover Vet"
+      ],
+      "notes": "Konfirmasi syarat, ketentuan, dan masa berlaku promo ke admin Clover Vet."
+    }
+  ],
+  "services": [
+    {
+      "category": "konsultasi_dan_pemeriksaan",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price_unit": "per kunjungan",
+      "items": [
+        {
+          "id": 1,
+          "name": "Konsultasi dan pemeriksaan dokter",
+          "price": 55000,
+          "regular_price": 110000,
+          "status": "aktif",
+          "description": "Pemeriksaan langsung dan konsultasi dengan dokter hewan.",
+          "discount_percent": 50,
+          "promotion_condition": "Promo Grand Opening untuk 20 pasien pertama (berlaku selama 3 bulan pertama sesuai ketentuan promo). Konfirmasi ketersediaan kuota ke admin."
+        },
+        {
+          "id": 2,
+          "name": "Jasa dokter kontrol",
+          "price": 70000,
+          "status": "aktif",
+          "description": "Biaya jasa dokter untuk kontrol."
+        }
+      ]
+    },
+    {
+      "category": "vaksinasi",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per vaksinasi",
+      "items": [
+        {
+          "id": 3,
+          "name": "Felocell 3 (Vaksin F3)",
+          "price": 235000,
+          "status": "aktif"
+        },
+        {
+          "id": 4,
+          "name": "Felocell 4 (Vaksin F4)",
+          "price": 265000,
+          "status": "aktif"
+        },
+        {
+          "id": 5,
+          "name": "Vaksin Rabies",
+          "price": 125000,
+          "status": "aktif"
+        },
+        {
+          "id": 6,
+          "name": "Felocell 3 + Rabies",
+          "price": 335000,
+          "status": "aktif"
+        },
+        {
+          "id": 7,
+          "name": "Felocell 4 + Rabies",
+          "price": 365000,
+          "status": "aktif"
+        }
+      ]
+    },
+    {
+      "category": "vaksinasi",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per vaksinasi",
+      "items": [
+        {
+          "id": 8,
+          "name": "Vanguard 5L",
+          "price": 325000,
+          "status": "aktif"
+        },
+        {
+          "id": 9,
+          "name": "Vanguard 5L4CV",
+          "price": 395000,
+          "status": "aktif"
+        },
+        {
+          "id": 10,
+          "name": "Vaksin Rabies",
+          "price": 125000,
+          "status": "aktif"
+        },
+        {
+          "id": 11,
+          "name": "Vanguard 5L + Rabies",
+          "price": 425000,
+          "status": "aktif"
+        },
+        {
+          "id": 12,
+          "name": "Vanguard 5L4CV + Rabies",
+          "price": 495000,
+          "status": "aktif"
+        }
+      ]
+    },
+    {
+      "category": "sterilisasi",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "id": 13,
+          "name": "Steril kucing jantan",
+          "price": 210000,
+          "regular_price": 600000,
+          "status": "aktif",
+          "discount_percent": 65
+        },
+        {
+          "id": 14,
+          "name": "Steril kucing betina",
+          "price": 315000,
+          "regular_price": 900000,
+          "status": "aktif",
+          "discount_percent": 65
+        }
+      ],
+      "promotion_condition": "Promo untuk 20 pendaftar pertama dan berakhir setelah kuota terpenuhi. Syarat dan ketentuan berlaku; konfirmasi ke admin.",
+      "includes": [
+        "Konsultasi Dokter",
+        "Pemeriksaan Kesehatan",
+        "Obat Pasca Operasi (injeksi, obat oral, dan salep luka)",
+        "Kontrol Jahitan"
+      ]
+    },
+    {
+      "category": "sterilisasi",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "id": 15,
+          "name": "Steril anjing jantan small breed (<5 kg)",
+          "price": 570000,
+          "regular_price": 950000,
+          "status": "aktif",
+          "discount_percent": 40
+        },
+        {
+          "id": 16,
+          "name": "Steril anjing betina small breed (<5 kg)",
+          "price": 900000,
+          "regular_price": 1500000,
+          "status": "aktif",
+          "discount_percent": 40
+        },
+        {
+          "id": 17,
+          "name": "Steril anjing jantan medium breed (5–12 kg)",
+          "price": 810000,
+          "regular_price": 1350000,
+          "status": "aktif",
+          "discount_percent": 40
+        },
+        {
+          "id": 18,
+          "name": "Steril anjing betina medium breed (5–12 kg)",
+          "price": 1200000,
+          "regular_price": 2000000,
+          "status": "aktif",
+          "discount_percent": 40
+        },
+        {
+          "id": 19,
+          "name": "Steril anjing jantan large breed (>12 kg)",
+          "price": 1170000,
+          "regular_price": 1950000,
+          "status": "aktif",
+          "discount_percent": 40
+        },
+        {
+          "id": 20,
+          "name": "Steril anjing betina large breed (>12 kg)",
+          "price": null,
+          "status": "perlu_konfirmasi",
+          "notes": "Harga steril anjing betina large breed belum tersedia. Arahkan pemilik untuk menghubungi admin."
+        }
+      ],
+      "promotion_condition": "Promo untuk 20 pendaftar pertama dan berakhir setelah kuota terpenuhi. Syarat dan ketentuan berlaku; konfirmasi ke admin.",
+      "notes": "Harga steril anjing betina large breed belum tersedia; arahkan ke admin.",
+      "includes": [
+        "Konsultasi Dokter",
+        "Pemeriksaan Kesehatan",
+        "Obat Pasca Operasi",
+        "Kontrol Jahitan"
+      ]
+    },
+    {
+      "category": "grooming",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per grooming",
+      "items": [
+        {
+          "id": 21,
+          "name": "Grooming kucing sehat",
+          "price": 55000,
+          "status": "aktif"
+        },
+        {
+          "id": 22,
+          "name": "Grooming kucing kutu",
+          "price": 75000,
+          "status": "aktif"
+        },
+        {
+          "id": 23,
+          "name": "Grooming kucing jamur",
+          "price": 75000,
+          "status": "aktif"
+        },
+        {
+          "id": 24,
+          "name": "Grooming kucing kombinasi",
+          "price": 90000,
+          "status": "aktif"
+        }
+      ],
+      "benefit": "Gratis vitamin (Vitamin Kulit & Bulu dan Vitamin Imun) khusus pasien grooming."
+    },
+    {
+      "category": "grooming",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per grooming",
+      "items": [
+        {
+          "id": 25,
+          "name": "Grooming anjing sehat small breed (<5 kg)",
+          "price": 80000,
+          "status": "aktif"
+        },
+        {
+          "id": 26,
+          "name": "Grooming anjing kutu small breed (<5 kg)",
+          "price": 95000,
+          "status": "aktif"
+        },
+        {
+          "id": 27,
+          "name": "Grooming anjing jamur small breed (<5 kg)",
+          "price": 95000,
+          "status": "aktif"
+        },
+        {
+          "id": 28,
+          "name": "Grooming anjing kombinasi small breed (<5 kg)",
+          "price": 110000,
+          "status": "aktif"
+        },
+        {
+          "id": 29,
+          "name": "Grooming anjing sehat medium breed (5–10 kg)",
+          "price": 150000,
+          "status": "aktif"
+        },
+        {
+          "id": 30,
+          "name": "Grooming anjing kutu medium breed (5–10 kg)",
+          "price": 175000,
+          "status": "aktif"
+        },
+        {
+          "id": 31,
+          "name": "Grooming anjing jamur medium breed (5–10 kg)",
+          "price": 175000,
+          "status": "aktif"
+        },
+        {
+          "id": 32,
+          "name": "Grooming anjing kombinasi medium breed (5–10 kg)",
+          "price": 200000,
+          "status": "aktif"
+        }
+      ],
+      "benefit": "Gratis vitamin (Vitamin Kulit & Bulu dan Vitamin Imun) khusus pasien grooming."
+    },
+    {
+      "category": "grooming_tambahan",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "id": 33,
+          "name": "Gosok gigi",
+          "price": 20000,
+          "status": "aktif"
+        },
+        {
+          "id": 34,
+          "name": "Lion Cut",
+          "price": 95000,
+          "status": "aktif"
+        },
+        {
+          "id": 35,
+          "name": "Cukur gimbal",
+          "price": 55000,
+          "status": "aktif"
+        },
+        {
+          "id": 36,
+          "name": "Cukur rapih",
+          "price": 88000,
+          "status": "aktif"
+        }
+      ]
+    },
+    {
+      "category": "pet_hotel",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "id": 37,
+          "name": "Pet hotel kucing termasuk dry food",
+          "price": 65000,
+          "status": "aktif"
+        },
+        {
+          "id": 38,
+          "name": "Pet hotel kucing membawa pakan sendiri",
+          "price": 55000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Tanyakan ketersediaan kandang dan ketentuan menginap kepada admin."
+    },
+    {
+      "category": "pet_hotel",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "id": 39,
+          "name": "Pet hotel anjing small breed",
+          "price": 95000,
+          "status": "aktif"
+        },
+        {
+          "id": 40,
+          "name": "Pet hotel anjing medium breed",
+          "price": 135000,
+          "status": "aktif"
+        },
+        {
+          "id": 41,
+          "name": "Pet hotel anjing large breed",
+          "price": 175000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Tanyakan ketersediaan kandang dan ketentuan menginap kepada admin."
+    },
+    {
+      "category": "rawat_inap",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "id": 42,
+          "name": "Rawat inap kucing non-infeksius",
+          "price": 65000,
+          "status": "aktif"
+        },
+        {
+          "id": 43,
+          "name": "Rawat inap kucing infeksius",
+          "price": 95000,
+          "status": "aktif"
+        },
+        {
+          "id": 44,
+          "name": "Rawat inap kucing observasi",
+          "price": 65000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Tarif per malam. Konfirmasi ketersediaan kandang dan ketentuan rawat inap kepada admin."
+    },
+    {
+      "category": "rawat_inap",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per malam",
+      "items": [
+        {
+          "id": 45,
+          "name": "Rawat inap anjing non-infeksius",
+          "price": 95000,
+          "status": "aktif"
+        },
+        {
+          "id": 46,
+          "name": "Rawat inap anjing infeksius",
+          "price": 100000,
+          "status": "aktif"
+        },
+        {
+          "id": 47,
+          "name": "Rawat inap anjing observasi",
+          "price": 60000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Tarif per malam. Konfirmasi ketersediaan kandang dan ketentuan rawat inap kepada admin."
+    },
+    {
+      "category": "home_visit",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "price_unit": "per kunjungan",
+      "items": [
+        {
+          "id": 48,
+          "name": "Biaya kunjungan dokter ke rumah (<3 km)",
+          "price": 50000,
+          "status": "aktif"
+        },
+        {
+          "id": 49,
+          "name": "Biaya kunjungan dokter ke rumah (3–5 km)",
+          "price": 100000,
+          "status": "aktif"
+        },
+        {
+          "id": 50,
+          "name": "Biaya kunjungan dokter ke rumah (5–10 km)",
+          "price": 150000,
+          "status": "aktif"
+        },
+        {
+          "id": 51,
+          "name": "Biaya kunjungan dokter ke rumah (10–15 km)",
+          "price": 200000,
+          "status": "aktif"
+        },
+        {
+          "id": 52,
+          "name": "Biaya kunjungan dokter ke rumah (15–20 km)",
+          "price": 250000,
+          "status": "aktif"
+        },
+        {
+          "id": 53,
+          "name": "Biaya kunjungan dokter ke rumah (20–25 km)",
+          "price": 300000,
+          "status": "aktif"
+        },
+        {
+          "id": 54,
+          "name": "Biaya kunjungan dokter ke rumah (25–30 km)",
+          "price": 350000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Biaya pemeriksaan dan obat ditanyakan terpisah kepada admin."
+    },
+    {
+      "category": "antar_jemput",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "id": 55,
+          "name": "Antar-jemput hewan (<3 km)",
+          "price": 0,
+          "status": "aktif",
+          "price_label": "Gratis"
+        },
+        {
+          "id": 56,
+          "name": "Antar-jemput hewan (>3 km)",
+          "price": 15000,
+          "price_unit": "per km",
+          "status": "aktif",
+          "price_label": "Tambahan Rp15.000 per km"
+        }
+      ],
+      "notes": "Hewan dijemput dan diantar kembali oleh tim klinik. Konfirmasi detail jarak dan biaya kepada admin."
+    },
+    {
+      "category": "tindakan_poli",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "id": 57,
+          "name": "Tindakan Infus IV",
+          "price": null,
+          "status": "perlu_konfirmasi",
+          "notes": "Tarif belum ditetapkan (terdapat indikasi salah ketik pada katalog). Konfirmasi ke admin."
+        },
+        {
+          "id": 58,
+          "name": "Tindakan Infus SC",
+          "price": 50000,
+          "status": "aktif"
+        },
+        {
+          "id": 59,
+          "name": "Infus tambahan per botol",
+          "price": 35000,
+          "status": "aktif"
+        },
+        {
+          "id": 60,
+          "name": "Nebulizer per sesi (15 menit)",
+          "price": 100000,
+          "status": "aktif"
+        },
+        {
+          "id": 61,
+          "name": "Oksigenasi per sesi (15 menit)",
+          "price": 120000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Jenis tindakan dan kecocokannya ditentukan dokter setelah pemeriksaan."
+    },
+    {
+      "category": "laboratorium",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "id": 62,
+          "name": "Pemeriksaan lab telinga",
+          "price": 75000,
+          "status": "aktif"
+        },
+        {
+          "id": 63,
+          "name": "Pemeriksaan lab kulit",
+          "price": 25000,
+          "status": "aktif"
+        },
+        {
+          "id": 64,
+          "name": "Pemeriksaan ulas darah",
+          "price": 125000,
+          "status": "aktif"
+        },
+        {
+          "id": 65,
+          "name": "Pemeriksaan pewarnaan sampel (sitologi)",
+          "price": 125000,
+          "status": "aktif"
+        },
+        {
+          "id": 66,
+          "name": "Pemeriksaan lab urine",
+          "price": 100000,
+          "status": "aktif"
+        },
+        {
+          "id": 67,
+          "name": "Test Kit CPV",
+          "price": 300000,
+          "status": "aktif"
+        },
+        {
+          "id": 68,
+          "name": "Test Kit Tri combo",
+          "price": 375000,
+          "status": "aktif"
+        },
+        {
+          "id": 69,
+          "name": "Test Kit FPV",
+          "price": 295000,
+          "status": "aktif"
+        },
+        {
+          "id": 70,
+          "name": "Test Kit Toxo",
+          "price": 300000,
+          "status": "aktif"
+        },
+        {
+          "id": 71,
+          "name": "Hematologi darah",
+          "price": 275000,
+          "status": "aktif"
+        },
+        {
+          "id": 72,
+          "name": "Kimia darah",
+          "price": 700000,
+          "status": "aktif"
+        },
+        {
+          "id": 73,
+          "name": "Cek darah lengkap",
+          "price": 850000,
+          "status": "aktif"
+        },
+        {
+          "id": 74,
+          "name": "USG",
+          "price": 300000,
+          "status": "aktif"
+        },
+        {
+          "id": 75,
+          "name": "Gula darah",
+          "price": 100000,
+          "status": "aktif"
+        },
+        {
+          "id": 76,
+          "name": "X-ray 2 view",
+          "price": 500000,
+          "status": "aktif"
+        },
+        {
+          "id": 77,
+          "name": "X-ray 4 view",
+          "price": 1000000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Tidak semua tes dirinci berdasarkan spesies. Pastikan ketersediaan dan kecocokan pemeriksaan kepada dokter/admin."
+    },
+    {
+      "category": "tindakan_bedah",
+      "species": [
+        "kucing"
+      ],
+      "items": [
+        {
+          "id": 78,
+          "name": "Enukleasi kucing",
+          "price": 1000000,
+          "status": "aktif"
+        }
+      ]
+    },
+    {
+      "category": "tindakan_bedah",
+      "species": [
+        "anjing"
+      ],
+      "items": [
+        {
+          "id": 79,
+          "name": "Enukleasi anjing <5 kg",
+          "price": 1500000,
+          "status": "aktif"
+        },
+        {
+          "id": 80,
+          "name": "Pembersihan luka",
+          "price": 100000,
+          "status": "aktif"
+        },
+        {
+          "id": 81,
+          "name": "Jahit luka",
+          "price": 350000,
+          "status": "aktif"
+        }
+      ]
+    },
+    {
+      "category": "pemasangan_urin_kateter",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per tindakan",
+      "items": [
+        {
+          "id": 82,
+          "name": "Jasa pemasangan urin kateter kucing",
+          "price": 450000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Biaya jasa pemasangan. Dibedakan dari harga barang kateter."
+    },
+    {
+      "category": "pemasangan_urin_kateter",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per tindakan",
+      "items": [
+        {
+          "id": 83,
+          "name": "Jasa pemasangan urin kateter anjing",
+          "price": 650000,
+          "status": "perlu_konfirmasi"
+        }
+      ],
+      "notes": "Biaya jasa pemasangan. Dibedakan dari harga barang kateter. Tarif perlu dikonfirmasi ke admin."
+    },
+    {
+      "category": "barang_kateter_urin",
+      "species": [
+        "kucing"
+      ],
+      "price_unit": "per barang",
+      "items": [
+        {
+          "id": 84,
+          "name": "Kateter urin kucing (barang)",
+          "price": 450000,
+          "status": "aktif"
+        }
+      ],
+      "notes": "Harga barang kateter. Tidak termasuk jasa pemasangan."
+    },
+    {
+      "category": "barang_kateter_urin",
+      "species": [
+        "anjing"
+      ],
+      "price_unit": "per barang",
+      "items": [
+        {
+          "id": 85,
+          "name": "Kateter urin anjing (barang)",
+          "price": 700000,
+          "status": "perlu_konfirmasi"
+        }
+      ],
+      "notes": "Harga barang kateter. Tidak termasuk jasa pemasangan. Tarif perlu dikonfirmasi ke admin."
+    },
+    {
+      "category": "operasi_umum",
+      "species": [
+        "kucing",
+        "anjing",
+        "lainnya"
+      ],
+      "items": [
+        {
+          "id": 86,
+          "name": "Operasi umum",
+          "price": null,
+          "status": "perlu_konfirmasi"
+        }
+      ],
+      "notes": "Biaya operasi bergantung pada jenis tindakan dan kondisi hewan. Arahkan pemilik untuk konsultasi dengan dokter/admin."
+    }
+  ],
+  "chatbot_rules": {
+    "dental_scaling": "Dental cleaning/scaling tidak ditampilkan sebagai layanan berharga. Jika ditanyakan, arahkan pelanggan untuk menghubungi admin Clover Vet.",
+    "boarding_units": "Rawat inap dan pet hotel selalu ditampilkan dengan satuan per malam.",
+    "injection_services": "Jangan tampilkan layanan injeksi atau obat racik dari daftar layanan.",
+    "catheter_distinction": "Bedakan jasa pemasangan urin kateter dari barang kateter. Jangan menjumlahkan atau menyamakan keduanya; jelaskan keduanya sebagai komponen berbeda jika pelanggan menanyakan rincian.",
+    "other_animals": "Gunakan label spesies 'lainnya' untuk hewan selain kucing dan anjing pada layanan umum yang relevan."
+  }
+}

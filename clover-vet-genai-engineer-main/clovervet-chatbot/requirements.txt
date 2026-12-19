@@ -1,0 +1,8 @@
+google-genai>=3.3
+pydantic>=2
+scikit-learn==1.6.1   # sama dengan versi saat model AE-1 disimpan
+joblib
+fastapi>=0.115        # layanan HTTP (server.py)
+uvicorn>=0.30
+httpx                 # TestClient di tests/test_server.py
+pytest

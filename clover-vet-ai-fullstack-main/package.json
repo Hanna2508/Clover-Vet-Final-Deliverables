@@ -1,0 +1,12 @@
+{
+  "name": "clover-vet-ai",
+  "private": true,
+  "scripts": {
+    "pasang": "npm install && npm install --prefix backend && npm install --prefix admin && npm install --prefix pelanggan",
+    "dev": "concurrently -k -n BE,ADMIN,WEB -c blue,green,magenta \"npm run dev --prefix backend\" \"npm run dev --prefix admin -- --port 5174 --strictPort\" \"npm run dev --prefix pelanggan -- --port 5173 --strictPort\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "clover-vet-ai": "file:.."
+  }
+}

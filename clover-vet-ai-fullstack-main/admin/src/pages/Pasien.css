@@ -1,0 +1,1058 @@
+.pasien-page {
+    max-width: 1440px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.pasien-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.pasien-header h1 {
+    margin-bottom: 5px;
+    color: #2d503c;
+    font-size: 28px;
+}
+
+.pasien-header p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.pasien-primary,
+.pasien-outline,
+.pasien-cancel {
+    display: inline-flex;
+    min-height: 38px;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 14px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.18s, border-color 0.18s, color 0.18s;
+}
+
+.pasien-primary {
+    min-height: 42px;
+    padding: 10px 18px;
+    border-color: #3b6249;
+    background: #3b6249;
+    color: #fff;
+}
+
+.pasien-primary:hover {
+    border-color: #2f4f3b;
+    background: #2f4f3b;
+}
+
+.pasien-primary:disabled,
+.pasien-cancel:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.pasien-outline {
+    border-color: #3b6249;
+    background: #fff;
+    color: #3b6249;
+}
+
+.pasien-outline:hover {
+    background: #f0f5f0;
+}
+
+.pasien-cancel {
+    border-color: #e5e7eb;
+    background: #fff;
+    color: #374151;
+}
+
+.pasien-cancel:hover {
+    background: #f7f6f2;
+}
+
+.pasien-alert {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid #c9dcc4;
+    border-radius: 8px;
+    background: #e9f1e7;
+    color: #3b6249;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pasien-alert button,
+.pasien-close {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.pasien-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.pasien-summary-card {
+    display: flex;
+    min-height: 128px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 10px 28px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.pasien-summary-heading {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+    margin-bottom: 10px;
+}
+
+.pasien-summary-heading > span:first-child {
+    color: #6b7280;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.pasien-summary-card strong {
+    color: #2d503c;
+    font-size: 21px;
+    line-height: 1.15;
+}
+
+.pasien-summary-icon {
+    display: flex;
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #edf3ed;
+    color: #3b6249;
+    font-size: 14px;
+}
+
+.pasien-directory {
+    min-width: 0;
+    padding: 22px 24px 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.pasien-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.pasien-search {
+    display: flex;
+    width: min(380px, 100%);
+    min-width: 260px;
+    height: 42px;
+    flex: 1;
+    align-items: center;
+    gap: 9px;
+    padding: 0 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    color: #6b7280;
+}
+
+.pasien-search:focus-within {
+    border-color: #3b6249;
+    box-shadow: 0 0 0 2px rgb(59 98 73 / 10%);
+}
+
+.pasien-search input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #1f2937;
+    font: inherit;
+    font-size: 13px;
+}
+
+.pasien-search input::placeholder {
+    color: #9ca3af;
+}
+
+.pasien-filters {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.pasien-filters button {
+    min-height: 35px;
+    padding: 7px 13px;
+    border: 1px solid #e5e7eb;
+    border-radius: 9999px;
+    background: #fff;
+    color: #374151;
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.pasien-filters button:hover {
+    border-color: #3b6249;
+}
+
+.pasien-filters button.aktif {
+    border-color: #3b6249;
+    background: #3b6249;
+    color: #fff;
+}
+
+.pasien-table-wrap {
+    overflow-x: auto;
+}
+
+.pasien-table {
+    width: 100%;
+    min-width: 1120px;
+    border-collapse: collapse;
+    color: #1f2937;
+    font-size: 13px;
+    table-layout: fixed;
+}
+
+.pasien-table th {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #6b7280;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.pasien-table th:nth-child(1) { width: 115px; }
+.pasien-table th:nth-child(2) { width: 190px; }
+.pasien-table th:nth-child(3) { width: 145px; }
+.pasien-table th:nth-child(4) { width: 165px; }
+.pasien-table th:nth-child(5) { width: 165px; }
+.pasien-table th:nth-child(6) { width: 150px; }
+.pasien-table th:nth-child(7) { width: 90px; }
+
+.pasien-table td {
+    height: 72px;
+    padding: 11px 10px;
+    border-bottom: 1px solid #eef0f2;
+    vertical-align: middle;
+}
+
+.pasien-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.pasien-table tbody tr:hover {
+    background: #fbfbf8;
+}
+
+.pasien-code {
+    color: #374151;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pasien-pet-line {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.pasien-pet-line strong,
+.pasien-cell-main {
+    display: block;
+    overflow: hidden;
+    color: #1f2937;
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pasien-table td small {
+    display: block;
+    overflow: hidden;
+    margin-top: 5px;
+    color: #6b7280;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pasien-species,
+.pasien-verified,
+.pasien-unverified {
+    display: inline-flex;
+    width: fit-content;
+    align-items: center;
+    border-radius: 9999px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.pasien-species {
+    padding: 4px 8px;
+}
+
+.pasien-species.kucing {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.pasien-species.anjing {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.pasien-species.lainnya {
+    background: #f3f4f6;
+    color: #374151;
+}
+
+.pasien-phone {
+    display: inline-block;
+    margin-top: 4px;
+    color: #2563eb;
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.pasien-phone:hover {
+    color: #1d4ed8;
+}
+
+.pasien-verified,
+.pasien-unverified {
+    padding: 4px 7px;
+}
+
+.pasien-verified {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.pasien-unverified {
+    background: #f3f4f6;
+    color: #6b7280;
+}
+
+.pasien-table .pasien-outline {
+    min-height: 32px;
+    padding: 6px 11px;
+    font-size: 12px;
+}
+
+.pasien-empty {
+    height: 120px !important;
+    color: #6b7280;
+    text-align: center;
+}
+
+.pasien-overlay {
+    position: fixed;
+    z-index: 110;
+    inset: 0;
+    display: flex;
+    justify-content: flex-end;
+    background: rgb(0 0 0 / 40%);
+}
+
+.pasien-drawer {
+    display: flex;
+    width: min(600px, 100%);
+    height: 100%;
+    flex-direction: column;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: -12px 0 36px rgb(20 30 23 / 12%);
+    animation: pasien-slide-in 0.22s ease-out;
+}
+
+.pasien-form-drawer {
+    width: min(760px, 100%);
+}
+
+@keyframes pasien-slide-in {
+    from { transform: translateX(24px); opacity: 0.8; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.pasien-drawer-header {
+    display: flex;
+    flex-shrink: 0;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 28px 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.pasien-drawer-header h2 {
+    color: #2d503c;
+    font-size: 21px;
+}
+
+.pasien-drawer-header p {
+    margin-top: 5px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.pasien-close {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    color: #6b7280;
+    font-size: 19px;
+}
+
+.pasien-close:hover {
+    background: #f7f6f2;
+}
+
+.pasien-form,
+.pasien-detail-content {
+    display: flex;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+}
+
+.pasien-form-content {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+    overflow-y: auto;
+    padding: 28px 32px;
+}
+
+.pasien-detail-content {
+    gap: 22px;
+    overflow-y: auto;
+    padding: 22px 28px;
+}
+
+.pasien-form-section {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex-shrink: 0;
+}
+
+.pasien-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eef0f2;
+}
+
+.pasien-section-number {
+    display: flex;
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #edf3ed;
+    color: #3b6249;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pasien-section-heading h3 {
+    color: #2d503c;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.pasien-section-heading p {
+    margin-top: 3px;
+    color: #6b7280;
+    font-size: 11px;
+}
+
+.pasien-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.pasien-owner-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+        "name phone"
+        "address email";
+}
+
+.pasien-pet-column {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.pasien-owner-name { grid-area: name; }
+.pasien-owner-phone { grid-area: phone; }
+.pasien-owner-address { grid-area: address; }
+.pasien-owner-email { grid-area: email; }
+
+.pasien-field {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #374151;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.pasien-field input,
+.pasien-field select,
+.pasien-field textarea {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 12px;
+    border: 1px solid #dfe3e7;
+    border-radius: 7px;
+    outline: 0;
+    background: #fff;
+    color: #1f2937;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.pasien-field input::placeholder,
+.pasien-field textarea::placeholder {
+    color: #9ca3af;
+    opacity: 1;
+}
+
+.pasien-date-input {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 12px;
+    border: 1px solid #dfe3e7;
+    border-radius: 7px;
+    background: #fff;
+    font-size: 13px;
+}
+
+.pasien-field select {
+    appearance: none;
+    padding-right: 36px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231f2937' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 14px;
+}
+
+.pasien-field select:invalid,
+.pasien-field select:disabled {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239ca3af' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+
+.pasien-field select:invalid {
+    color: #9ca3af;
+}
+
+.pasien-field textarea {
+    min-height: 72px;
+    resize: vertical;
+}
+
+.pasien-field input:focus,
+.pasien-field select:focus,
+.pasien-field textarea:focus {
+    border-color: #3b6249;
+    box-shadow: 0 0 0 2px rgb(59 98 73 / 10%);
+}
+
+.pasien-field input[readonly],
+.pasien-field textarea[readonly] {
+    background: #f7f6f2;
+    color: #6b7280;
+}
+
+.pasien-owner-last-visit {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 28px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #f8faf8;
+}
+
+.pasien-owner-last-visit span {
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.pasien-owner-last-visit strong {
+    color: #374151;
+    font-size: 12px;
+}
+
+.pasien-form-error {
+    padding: 10px 12px;
+    border-radius: 7px;
+    background: #fef2f2;
+    color: #991b1b;
+    font-size: 12px;
+}
+
+.pasien-form-footer {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: flex-end;
+    gap: 9px;
+    padding: 14px 28px;
+    border-top: 1px solid #e5e7eb;
+    background: #fff;
+}
+
+.pasien-form-footer .pasien-cancel {
+    margin-right: auto;
+}
+
+.pasien-detail-content {
+    gap: 18px;
+}
+
+.pasien-detail-content > * {
+    flex-shrink: 0;
+}
+
+.pasien-profile-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 17px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: #fbfcfa;
+}
+
+.pasien-pet-avatar {
+    display: flex;
+    width: 54px;
+    height: 54px;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 16px;
+    background: #edf3ed;
+    font-size: 27px;
+}
+
+.pasien-profile-main {
+    min-width: 0;
+    flex: 1;
+}
+
+.pasien-profile-title {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.pasien-profile-title h3 {
+    color: #2d503c;
+    font-family: var(--font-body);
+    font-size: 18px;
+}
+
+.pasien-profile-title > div > span {
+    display: block;
+    margin-top: 3px;
+    color: #6b7280;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 11px;
+}
+
+.pasien-profile-main > p {
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.pasien-allergy {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 1px solid #f5d894;
+    border-radius: 9px;
+    background: #fffbeb;
+    color: #92400e;
+    font-size: 12px;
+}
+
+.pasien-allergy > svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+}
+
+.pasien-allergy p {
+    margin-top: 3px;
+    line-height: 1.5;
+}
+
+.pasien-vitals-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 24px;
+    padding: 0 2px;
+}
+
+.pasien-vitals-grid > div {
+    display: flex;
+    min-width: 0;
+    min-height: 60px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    border-bottom: 1px solid #eef0f2;
+}
+
+.pasien-vitals-grid > .pasien-vital-extended {
+    min-height: 120px;
+    justify-content: flex-start;
+    padding-top: 14px;
+}
+
+.pasien-vitals-grid span {
+    color: #6b7280;
+    font-size: 11px;
+}
+
+.pasien-vitals-grid strong,
+.pasien-vitals-grid a {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
+    color: #374151;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.pasien-vitals-grid a {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 5px;
+    color: #2563eb;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+
+.pasien-vitals-grid a:hover {
+    color: #1d4ed8;
+}
+
+.pasien-vitals-grid strong.status-baik {
+    color: #166534;
+}
+
+.pasien-vitals-grid strong.status-perlu {
+    color: #92400e;
+}
+
+.pasien-vitals-grid strong.status-netral {
+    color: #6b7280;
+}
+
+.pasien-tabs {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.pasien-tabs button {
+    position: relative;
+    min-height: 42px;
+    padding: 9px 2px;
+    border: 0;
+    background: transparent;
+    color: #6b7280;
+    font: inherit;
+    font-size: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.pasien-tabs button.aktif {
+    color: #3b6249;
+    font-weight: 600;
+}
+
+.pasien-tabs button.aktif::after {
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 2px;
+    background: #3b6249;
+    content: '';
+}
+
+.pasien-history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.pasien-history-item {
+    position: relative;
+    display: flex;
+    gap: 13px;
+    padding: 0 0 19px 2px;
+}
+
+.pasien-history-item:not(:last-child)::before {
+    position: absolute;
+    top: 13px;
+    bottom: -2px;
+    left: 7px;
+    width: 1px;
+    background: #e5e7eb;
+    content: '';
+}
+
+.pasien-history-dot {
+    position: relative;
+    z-index: 1;
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #5d8a68;
+    box-shadow: 0 0 0 1px #b8d0bb;
+}
+
+.pasien-history-item > div,
+.pasien-activity-item > div {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.pasien-history-item time,
+.pasien-activity-item time {
+    color: #6b7280;
+    font-size: 11px;
+}
+
+.pasien-history-item strong,
+.pasien-activity-item strong {
+    color: #374151;
+    font-size: 12px;
+}
+
+.pasien-history-item p,
+.pasien-history-item small,
+.pasien-activity-item small {
+    color: #6b7280;
+    font-size: 11px;
+    line-height: 1.45;
+}
+
+.pasien-activity-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 0;
+    border-bottom: 1px solid #eef0f2;
+}
+
+.pasien-activity-item:last-child {
+    border-bottom: 0;
+}
+
+.pasien-activity-status {
+    padding: 5px 8px;
+    border-radius: 9999px;
+    background: #f3f4f6;
+    color: #4b5563;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.pasien-history-empty {
+    padding: 28px 8px;
+    color: #6b7280;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 1100px) {
+    .pasien-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .pasien-search {
+        max-width: none;
+        width: 100%;
+    }
+
+    .pasien-filters {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 850px) {
+    .pasien-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .pasien-page {
+        gap: 18px;
+    }
+
+    .pasien-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .pasien-header .pasien-primary {
+        align-self: flex-start;
+    }
+
+    .pasien-summary {
+        gap: 10px;
+    }
+
+    .pasien-summary-card {
+        min-height: 98px;
+        padding: 8px 24px 12px;
+    }
+
+    .pasien-summary-icon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .pasien-summary-heading {
+        gap: 7px;
+        margin-bottom: 10px;
+    }
+
+    .pasien-summary-heading > span:first-child {
+        font-size: 11px;
+    }
+
+    .pasien-summary-card strong {
+        font-size: 17px;
+    }
+
+    .pasien-directory {
+        padding: 16px 14px 8px;
+    }
+
+    .pasien-filters {
+        max-width: calc(100vw - 60px);
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .pasien-drawer-header,
+    .pasien-form-content,
+    .pasien-detail-content {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .pasien-form-footer {
+        padding: 12px 18px;
+    }
+
+    .pasien-form-grid {
+        gap: 14px;
+    }
+
+    .pasien-profile-card {
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .pasien-pet-avatar {
+        width: 44px;
+        height: 44px;
+        border-radius: 13px;
+        font-size: 23px;
+    }
+
+    .pasien-profile-title h3 {
+        font-size: 16px;
+    }
+
+    .pasien-profile-title {
+        flex-wrap: wrap;
+    }
+
+    .pasien-vitals-grid {
+        gap: 0 10px;
+    }
+}

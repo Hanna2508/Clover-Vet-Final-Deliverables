@@ -1,0 +1,541 @@
+/* ===== Layout halaman ===== */
+.chatbot-page {
+    max-width: 1440px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.chatbot-header p {
+    margin-top: 4px;
+    font-size: 14px;
+}
+
+.chat-wrap {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    height: calc(100vh - 170px);
+    min-height: 480px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ===== Sidebar daftar chat ===== */
+.chat-sidebar {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--color-border);
+    min-height: 0;
+}
+
+.chat-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 14px 14px 10px;
+    padding: 8px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    color: var(--color-text);
+}
+
+.chat-search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 14px;
+    background: transparent;
+}
+
+.chat-filter {
+    display: flex;
+    gap: 6px;
+    padding: 0 14px 12px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.chat-filter button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+}
+
+.chat-filter button.aktif {
+    background: var(--color-button);
+    border-color: var(--color-button);
+    color: var(--color-button-text);
+}
+
+.filter-jumlah {
+    background: #d9534f;
+    color: #fff;
+    font-size: 11px;
+    border-radius: 999px;
+    padding: 0 6px;
+}
+
+.chat-list {
+    list-style: none;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.chat-kosong {
+    padding: 24px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.chat-item {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    padding: 12px 14px;
+    text-align: left;
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--color-border);
+    color: inherit;
+}
+
+.chat-item:hover {
+    background: var(--color-bg);
+}
+
+.chat-item.terpilih {
+    background: var(--color-footer-bg);
+}
+
+.avatar {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-weight: 600;
+}
+
+.chat-item-isi {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.chat-item-atas,
+.chat-item-bawah {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.chat-item-nama {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.chat-item-waktu {
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.chat-item-pesan {
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.unread {
+    flex-shrink: 0;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--color-button);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    display: grid;
+    place-items: center;
+}
+
+.chat-item-label {
+    display: flex;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+.label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+}
+
+.label-ai {
+    background: #e7f1ea;
+    color: var(--color-primary);
+}
+
+.label-admin {
+    background: #fff3d6;
+    color: #9a6a00;
+}
+
+.label-darurat {
+    background: #fde3e2;
+    color: #c0392b;
+}
+
+/* ===== Panel isi chat ===== */
+.chat-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: var(--color-bg);
+}
+
+.chat-belum-pilih {
+    margin: auto;
+    padding: 24px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.chat-panel-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.chat-panel-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-panel-info strong {
+    color: #333;
+}
+
+.chat-panel-info small {
+    font-size: 12px;
+}
+
+.btn-kembali-chat {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: var(--color-primary);
+}
+
+/* ===== Toggle AI on/off ===== */
+.toggle-ai {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.toggle-teks {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+}
+
+.toggle-ai input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-track {
+    position: relative;
+    width: 64px;
+    height: 30px;
+    border-radius: 999px;
+    background: #c9c9c9;
+    transition: background 0.2s;
+}
+
+.toggle-bulat {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s;
+}
+
+.toggle-label {
+    position: absolute;
+    top: 50%;
+    right: 9px;
+    transform: translateY(-50%);
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.toggle-ai input:checked + .toggle-track {
+    background: #34a853;
+}
+
+.toggle-ai input:checked + .toggle-track .toggle-bulat {
+    transform: translateX(34px);
+}
+
+.toggle-ai input:checked + .toggle-track .toggle-label {
+    right: auto;
+    left: 10px;
+}
+
+.toggle-ai input:focus-visible + .toggle-track {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* ===== Bubble pesan ===== */
+.chat-pesan-wrap {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.pemisah-tanggal {
+    text-align: center;
+    margin: 8px 0;
+}
+
+.pemisah-tanggal span,
+.pesan-sistem span {
+    display: inline-block;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+}
+
+.pesan-sistem {
+    text-align: center;
+    margin: 4px 0;
+}
+
+.pesan {
+    display: flex;
+}
+
+.pesan-pelanggan {
+    justify-content: flex-start;
+}
+
+.pesan-ai,
+.pesan-admin,
+.pesan-dokter {
+    justify-content: flex-end;
+}
+
+.bubble {
+    max-width: 70%;
+    padding: 8px 12px 6px;
+    border-radius: 12px;
+    font-size: 14px;
+    line-height: 1.45;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.06);
+}
+
+.pesan-dokter .bubble {
+    background: #e4eefb;
+    border-top-right-radius: 4px;
+}
+
+.pesan-dokter .bubble-pengirim {
+    color: #2f5f9e;
+}
+
+.bubble p {
+    white-space: pre-wrap;
+    word-break: break-word;
+    color: #222;
+}
+
+.pesan-pelanggan .bubble {
+    background: var(--color-white);
+    border-top-left-radius: 4px;
+}
+
+.pesan-ai .bubble {
+    background: #e7f1ea;
+    border-top-right-radius: 4px;
+}
+
+.pesan-admin .bubble {
+    background: #fff3d6;
+    border-top-right-radius: 4px;
+}
+
+.bubble-pengirim {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.pesan-ai .bubble-pengirim {
+    color: var(--color-primary);
+}
+
+.pesan-admin .bubble-pengirim {
+    color: #9a6a00;
+}
+
+.bubble-jam {
+    display: block;
+    text-align: right;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+/* ===== Kotak balasan ===== */
+.chat-input {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 12px 16px;
+    background: var(--color-white);
+    border-top: 1px solid var(--color-border);
+}
+
+.chat-input textarea {
+    flex: 1;
+    resize: none;
+    max-height: 120px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    outline: none;
+    field-sizing: content;
+}
+
+.chat-input textarea:focus {
+    border-color: var(--color-button);
+}
+
+.chat-input-info {
+    flex: 1;
+    font-size: 13px;
+    text-align: center;
+    padding: 8px;
+}
+
+.btn-kirim {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: none;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+    background: var(--color-button);
+    color: var(--color-button-text);
+}
+
+.btn-kirim:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ===== Layar kecil: daftar dan isi chat bergantian ===== */
+@media (max-width: 860px) {
+    .chat-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .chat-wrap.ada-aktif .chat-sidebar {
+        display: none;
+    }
+
+    .chat-wrap:not(.ada-aktif) .chat-panel {
+        display: none;
+    }
+
+    .btn-kembali-chat {
+        display: block;
+    }
+
+    .bubble {
+        max-width: 85%;
+    }
+}
+/* ===== Simulasi WhatsApp, galat, dan foto ===== */
+.chatbot-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.chat-galat {
+    padding: 8px 12px;
+    font-size: 13px;
+    color: #a12b2b;
+    background: #fdeaea;
+    border: 1px solid #f3c4c4;
+    border-radius: 8px;
+}
+
+.chat-galat-kirim {
+    margin: 0 12px 8px;
+}
+
+.bubble-gambar {
+    display: block;
+    max-width: 100%;
+    max-height: 260px;
+    border-radius: 8px;
+    margin-bottom: 4px;
+}
+
+.bubble-info {
+    font-size: 12px;
+    font-style: italic;
+    color: #777;
+}

@@ -1,0 +1,927 @@
+{
+  "meta": {
+    "jenis_data": "simulasi",
+    "periode_mulai": "2026-10-01",
+    "periode_selesai": "2026-11-30",
+    "tanggal_acuan_status": "2026-10-31"
+  },
+  "definisi_kpi": {
+    "total_booking": "Jumlah seluruh booking pada filter aktif",
+    "selesai": "Jumlah booking berstatus selesai",
+    "dikonfirmasi": "Jumlah booking berstatus dikonfirmasi",
+    "menunggu": "Jumlah booking berstatus menunggu",
+    "dibatalkan": "Jumlah booking berstatus dibatalkan",
+    "persentase_penyelesaian": "selesai / booking dengan jadwal sampai tanggal acuan x 100",
+    "persentase_pembatalan": "dibatalkan / total_booking x 100"
+  },
+  "kpi": {
+    "total_booking": 578,
+    "selesai": 297,
+    "dikonfirmasi": 97,
+    "menunggu": 136,
+    "dibatalkan": 48,
+    "persentase_penyelesaian": 89.2,
+    "persentase_pembatalan": 8.3
+  },
+  "jadwal_lewat_menunggu": 0,
+  "tren_harian": [
+    {
+      "periode": "2026-10-01",
+      "selesai": 8,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 8
+    },
+    {
+      "periode": "2026-10-02",
+      "selesai": 16,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 17
+    },
+    {
+      "periode": "2026-10-03",
+      "selesai": 11,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 3,
+      "total": 14
+    },
+    {
+      "periode": "2026-10-04",
+      "selesai": 17,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 3,
+      "total": 20
+    },
+    {
+      "periode": "2026-10-05",
+      "selesai": 4,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 4
+    },
+    {
+      "periode": "2026-10-06",
+      "selesai": 11,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 12
+    },
+    {
+      "periode": "2026-10-07",
+      "selesai": 5,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 6
+    },
+    {
+      "periode": "2026-10-08",
+      "selesai": 8,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 9
+    },
+    {
+      "periode": "2026-10-09",
+      "selesai": 12,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 12
+    },
+    {
+      "periode": "2026-10-10",
+      "selesai": 17,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 2,
+      "total": 19
+    },
+    {
+      "periode": "2026-10-11",
+      "selesai": 7,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 7
+    },
+    {
+      "periode": "2026-10-12",
+      "selesai": 4,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 4
+    },
+    {
+      "periode": "2026-10-13",
+      "selesai": 7,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 8
+    },
+    {
+      "periode": "2026-10-14",
+      "selesai": 4,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 4
+    },
+    {
+      "periode": "2026-10-15",
+      "selesai": 3,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 3
+    },
+    {
+      "periode": "2026-10-16",
+      "selesai": 8,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 9
+    },
+    {
+      "periode": "2026-10-17",
+      "selesai": 32,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 3,
+      "total": 35
+    },
+    {
+      "periode": "2026-10-18",
+      "selesai": 6,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 2,
+      "total": 8
+    },
+    {
+      "periode": "2026-10-19",
+      "selesai": 5,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 6
+    },
+    {
+      "periode": "2026-10-20",
+      "selesai": 17,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 2,
+      "total": 19
+    },
+    {
+      "periode": "2026-10-21",
+      "selesai": 12,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 13
+    },
+    {
+      "periode": "2026-10-22",
+      "selesai": 11,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 2,
+      "total": 13
+    },
+    {
+      "periode": "2026-10-23",
+      "selesai": 7,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 7
+    },
+    {
+      "periode": "2026-10-24",
+      "selesai": 11,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 12
+    },
+    {
+      "periode": "2026-10-25",
+      "selesai": 6,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 6
+    },
+    {
+      "periode": "2026-10-26",
+      "selesai": 2,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 3
+    },
+    {
+      "periode": "2026-10-27",
+      "selesai": 4,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 4
+    },
+    {
+      "periode": "2026-10-28",
+      "selesai": 13,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 14
+    },
+    {
+      "periode": "2026-10-29",
+      "selesai": 9,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 9
+    },
+    {
+      "periode": "2026-10-30",
+      "selesai": 11,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 4,
+      "total": 15
+    },
+    {
+      "periode": "2026-10-31",
+      "selesai": 9,
+      "dikonfirmasi": 4,
+      "menunggu": 0,
+      "dibatalkan": 0,
+      "total": 13
+    },
+    {
+      "periode": "2026-11-01",
+      "selesai": 0,
+      "dikonfirmasi": 8,
+      "menunggu": 3,
+      "dibatalkan": 2,
+      "total": 13
+    },
+    {
+      "periode": "2026-11-02",
+      "selesai": 0,
+      "dikonfirmasi": 7,
+      "menunggu": 1,
+      "dibatalkan": 0,
+      "total": 8
+    },
+    {
+      "periode": "2026-11-03",
+      "selesai": 0,
+      "dikonfirmasi": 10,
+      "menunggu": 1,
+      "dibatalkan": 1,
+      "total": 12
+    },
+    {
+      "periode": "2026-11-04",
+      "selesai": 0,
+      "dikonfirmasi": 7,
+      "menunggu": 7,
+      "dibatalkan": 0,
+      "total": 14
+    },
+    {
+      "periode": "2026-11-05",
+      "selesai": 0,
+      "dikonfirmasi": 4,
+      "menunggu": 2,
+      "dibatalkan": 1,
+      "total": 7
+    },
+    {
+      "periode": "2026-11-06",
+      "selesai": 0,
+      "dikonfirmasi": 3,
+      "menunggu": 2,
+      "dibatalkan": 0,
+      "total": 5
+    },
+    {
+      "periode": "2026-11-07",
+      "selesai": 0,
+      "dikonfirmasi": 7,
+      "menunggu": 4,
+      "dibatalkan": 0,
+      "total": 11
+    },
+    {
+      "periode": "2026-11-08",
+      "selesai": 0,
+      "dikonfirmasi": 4,
+      "menunggu": 3,
+      "dibatalkan": 1,
+      "total": 8
+    },
+    {
+      "periode": "2026-11-09",
+      "selesai": 0,
+      "dikonfirmasi": 1,
+      "menunggu": 1,
+      "dibatalkan": 0,
+      "total": 2
+    },
+    {
+      "periode": "2026-11-10",
+      "selesai": 0,
+      "dikonfirmasi": 3,
+      "menunggu": 4,
+      "dibatalkan": 0,
+      "total": 7
+    },
+    {
+      "periode": "2026-11-11",
+      "selesai": 0,
+      "dikonfirmasi": 6,
+      "menunggu": 6,
+      "dibatalkan": 0,
+      "total": 12
+    },
+    {
+      "periode": "2026-11-12",
+      "selesai": 0,
+      "dikonfirmasi": 4,
+      "menunggu": 13,
+      "dibatalkan": 0,
+      "total": 17
+    },
+    {
+      "periode": "2026-11-13",
+      "selesai": 0,
+      "dikonfirmasi": 3,
+      "menunggu": 3,
+      "dibatalkan": 1,
+      "total": 7
+    },
+    {
+      "periode": "2026-11-14",
+      "selesai": 0,
+      "dikonfirmasi": 8,
+      "menunggu": 20,
+      "dibatalkan": 1,
+      "total": 29
+    },
+    {
+      "periode": "2026-11-15",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 1,
+      "dibatalkan": 1,
+      "total": 2
+    },
+    {
+      "periode": "2026-11-16",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 5,
+      "dibatalkan": 1,
+      "total": 6
+    },
+    {
+      "periode": "2026-11-17",
+      "selesai": 0,
+      "dikonfirmasi": 3,
+      "menunggu": 6,
+      "dibatalkan": 0,
+      "total": 9
+    },
+    {
+      "periode": "2026-11-18",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 1,
+      "dibatalkan": 0,
+      "total": 1
+    },
+    {
+      "periode": "2026-11-19",
+      "selesai": 0,
+      "dikonfirmasi": 5,
+      "menunggu": 5,
+      "dibatalkan": 0,
+      "total": 10
+    },
+    {
+      "periode": "2026-11-20",
+      "selesai": 0,
+      "dikonfirmasi": 7,
+      "menunggu": 5,
+      "dibatalkan": 2,
+      "total": 14
+    },
+    {
+      "periode": "2026-11-21",
+      "selesai": 0,
+      "dikonfirmasi": 1,
+      "menunggu": 9,
+      "dibatalkan": 1,
+      "total": 11
+    },
+    {
+      "periode": "2026-11-22",
+      "selesai": 0,
+      "dikonfirmasi": 1,
+      "menunggu": 4,
+      "dibatalkan": 0,
+      "total": 5
+    },
+    {
+      "periode": "2026-11-23",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 2,
+      "dibatalkan": 0,
+      "total": 2
+    },
+    {
+      "periode": "2026-11-24",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 3,
+      "dibatalkan": 0,
+      "total": 3
+    },
+    {
+      "periode": "2026-11-25",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 1,
+      "total": 1
+    },
+    {
+      "periode": "2026-11-26",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 1,
+      "dibatalkan": 1,
+      "total": 2
+    },
+    {
+      "periode": "2026-11-27",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 1,
+      "dibatalkan": 0,
+      "total": 1
+    },
+    {
+      "periode": "2026-11-28",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 3,
+      "dibatalkan": 0,
+      "total": 3
+    },
+    {
+      "periode": "2026-11-29",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 5,
+      "dibatalkan": 1,
+      "total": 6
+    },
+    {
+      "periode": "2026-11-30",
+      "selesai": 0,
+      "dikonfirmasi": 1,
+      "menunggu": 15,
+      "dibatalkan": 1,
+      "total": 17
+    }
+  ],
+  "tren_mingguan": [
+    {
+      "periode": "2026-09-28",
+      "selesai": 52,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 7,
+      "total": 59
+    },
+    {
+      "periode": "2026-10-05",
+      "selesai": 64,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 5,
+      "total": 69
+    },
+    {
+      "periode": "2026-10-12",
+      "selesai": 64,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 7,
+      "total": 71
+    },
+    {
+      "periode": "2026-10-19",
+      "selesai": 69,
+      "dikonfirmasi": 0,
+      "menunggu": 0,
+      "dibatalkan": 7,
+      "total": 76
+    },
+    {
+      "periode": "2026-10-26",
+      "selesai": 48,
+      "dikonfirmasi": 12,
+      "menunggu": 3,
+      "dibatalkan": 8,
+      "total": 71
+    },
+    {
+      "periode": "2026-11-02",
+      "selesai": 0,
+      "dikonfirmasi": 42,
+      "menunggu": 20,
+      "dibatalkan": 3,
+      "total": 65
+    },
+    {
+      "periode": "2026-11-09",
+      "selesai": 0,
+      "dikonfirmasi": 25,
+      "menunggu": 48,
+      "dibatalkan": 3,
+      "total": 76
+    },
+    {
+      "periode": "2026-11-16",
+      "selesai": 0,
+      "dikonfirmasi": 17,
+      "menunggu": 35,
+      "dibatalkan": 4,
+      "total": 56
+    },
+    {
+      "periode": "2026-11-23",
+      "selesai": 0,
+      "dikonfirmasi": 0,
+      "menunggu": 15,
+      "dibatalkan": 3,
+      "total": 18
+    },
+    {
+      "periode": "2026-11-30",
+      "selesai": 0,
+      "dikonfirmasi": 1,
+      "menunggu": 15,
+      "dibatalkan": 1,
+      "total": 17
+    }
+  ],
+  "tren_bulanan": [
+    {
+      "periode": "2026-10-01",
+      "selesai": 297,
+      "dikonfirmasi": 4,
+      "menunggu": 0,
+      "dibatalkan": 32,
+      "total": 333
+    },
+    {
+      "periode": "2026-11-01",
+      "selesai": 0,
+      "dikonfirmasi": 93,
+      "menunggu": 136,
+      "dibatalkan": 16,
+      "total": 245
+    }
+  ],
+  "layanan": [
+    {
+      "keperluan": "Vaksinasi & Pengobatan",
+      "jumlah": 169,
+      "dibatalkan": 12,
+      "persentase": 29.2,
+      "persentase_pembatalan": 7.1
+    },
+    {
+      "keperluan": "Grooming",
+      "jumlah": 116,
+      "dibatalkan": 8,
+      "persentase": 20.1,
+      "persentase_pembatalan": 6.9
+    },
+    {
+      "keperluan": "Steril Kucing & Anjing",
+      "jumlah": 47,
+      "dibatalkan": 5,
+      "persentase": 8.1,
+      "persentase_pembatalan": 10.6
+    },
+    {
+      "keperluan": "Pet Hotel",
+      "jumlah": 45,
+      "dibatalkan": 9,
+      "persentase": 7.8,
+      "persentase_pembatalan": 20.0
+    },
+    {
+      "keperluan": "House Call",
+      "jumlah": 43,
+      "dibatalkan": 2,
+      "persentase": 7.4,
+      "persentase_pembatalan": 4.7
+    },
+    {
+      "keperluan": "Cek Laboratorium",
+      "jumlah": 41,
+      "dibatalkan": 4,
+      "persentase": 7.1,
+      "persentase_pembatalan": 9.8
+    },
+    {
+      "keperluan": "Antar Jemput",
+      "jumlah": 37,
+      "dibatalkan": 2,
+      "persentase": 6.4,
+      "persentase_pembatalan": 5.4
+    },
+    {
+      "keperluan": "Rawat Inap",
+      "jumlah": 33,
+      "dibatalkan": 1,
+      "persentase": 5.7,
+      "persentase_pembatalan": 3.0
+    },
+    {
+      "keperluan": "Operasi Mayor & Minor",
+      "jumlah": 30,
+      "dibatalkan": 3,
+      "persentase": 5.2,
+      "persentase_pembatalan": 10.0
+    },
+    {
+      "keperluan": "Dental Scaling",
+      "jumlah": 17,
+      "dibatalkan": 2,
+      "persentase": 2.9,
+      "persentase_pembatalan": 11.8
+    }
+  ],
+  "jenis_hewan": [
+    {
+      "jenis_hewan": "Kucing",
+      "jumlah": 325,
+      "dibatalkan": 27,
+      "persentase": 56.2,
+      "persentase_pembatalan": 8.3
+    },
+    {
+      "jenis_hewan": "Anjing",
+      "jumlah": 209,
+      "dibatalkan": 18,
+      "persentase": 36.2,
+      "persentase_pembatalan": 8.6
+    },
+    {
+      "jenis_hewan": "Kelinci",
+      "jumlah": 28,
+      "dibatalkan": 1,
+      "persentase": 4.8,
+      "persentase_pembatalan": 3.6
+    },
+    {
+      "jenis_hewan": "Hamster",
+      "jumlah": 16,
+      "dibatalkan": 2,
+      "persentase": 2.8,
+      "persentase_pembatalan": 12.5
+    }
+  ],
+  "hari": [
+    {
+      "hari": "Senin",
+      "jumlah": 52,
+      "jumlah_tanggal": 9,
+      "rata_rata": 5.8
+    },
+    {
+      "hari": "Selasa",
+      "jumlah": 74,
+      "jumlah_tanggal": 8,
+      "rata_rata": 9.2
+    },
+    {
+      "hari": "Rabu",
+      "jumlah": 65,
+      "jumlah_tanggal": 8,
+      "rata_rata": 8.1
+    },
+    {
+      "hari": "Kamis",
+      "jumlah": 78,
+      "jumlah_tanggal": 9,
+      "rata_rata": 8.7
+    },
+    {
+      "hari": "Jumat",
+      "jumlah": 87,
+      "jumlah_tanggal": 9,
+      "rata_rata": 9.7
+    },
+    {
+      "hari": "Sabtu",
+      "jumlah": 147,
+      "jumlah_tanggal": 9,
+      "rata_rata": 16.3
+    },
+    {
+      "hari": "Minggu",
+      "jumlah": 75,
+      "jumlah_tanggal": 9,
+      "rata_rata": 8.3
+    }
+  ],
+  "jam": [
+    {
+      "jam": "09.00",
+      "jumlah": 91
+    },
+    {
+      "jam": "10.00",
+      "jumlah": 83
+    },
+    {
+      "jam": "11.00",
+      "jumlah": 83
+    },
+    {
+      "jam": "12.00",
+      "jumlah": 34
+    },
+    {
+      "jam": "13.00",
+      "jumlah": 23
+    },
+    {
+      "jam": "14.00",
+      "jumlah": 43
+    },
+    {
+      "jam": "15.00",
+      "jumlah": 35
+    },
+    {
+      "jam": "16.00",
+      "jumlah": 50
+    },
+    {
+      "jam": "17.00",
+      "jumlah": 64
+    },
+    {
+      "jam": "18.00",
+      "jumlah": 54
+    },
+    {
+      "jam": "19.00",
+      "jumlah": 18
+    }
+  ],
+  "insights": [
+    {
+      "judul": "Permintaan terpusat pada dua layanan",
+      "topik": "Layanan",
+      "angka": "49,3%",
+      "keterangan": "booking ada di dua layanan teratas",
+      "batang": [
+        [
+          "Vaksinasi & Pengobatan",
+          169
+        ],
+        [
+          "Grooming",
+          116
+        ],
+        [
+          "Steril Kucing & Anjing",
+          47
+        ]
+      ],
+      "temuan": "Vaksinasi & Pengobatan dan Grooming adalah layanan yang paling banyak dipesan.",
+      "data": "169 dan 116 booking, gabungan 49,3% dari 578.",
+      "implikasi": "Ketersediaan petugas dan perlengkapan kedua layanan ini paling berpengaruh pada antrean.",
+      "rekomendasi": "Prioritaskan jadwal petugas serta stok perlengkapan untuk kedua layanan tersebut."
+    },
+    {
+      "judul": "Sabtu adalah hari tersibuk",
+      "topik": "Kepadatan hari",
+      "angka": "16,3",
+      "keterangan": "booking rata-rata tiap Sabtu",
+      "batang": [
+        [
+          "Sabtu",
+          16.3
+        ],
+        [
+          "Rata-rata",
+          9.4
+        ],
+        [
+          "Senin",
+          5.8
+        ]
+      ],
+      "temuan": "Rata-rata booking pada hari Sabtu jauh di atas hari lain.",
+      "data": "16,3 booking per hari Sabtu, sedangkan Senin 5,8.",
+      "implikasi": "Risiko antrean paling besar ada pada hari Sabtu.",
+      "rekomendasi": "Tambah petugas pada hari Sabtu dan arahkan jadwal yang fleksibel ke hari Senin."
+    },
+    {
+      "judul": "Jam kedatangan menumpuk pada waktu tertentu",
+      "topik": "Jam sibuk",
+      "angka": "44,5%",
+      "keterangan": "booking ada di tiga jam terpadat",
+      "batang": [
+        [
+          "09.00",
+          91
+        ],
+        [
+          "10.00",
+          83
+        ],
+        [
+          "11.00",
+          83
+        ]
+      ],
+      "temuan": "Tiga jam terpadat adalah 09.00, 10.00, 11.00.",
+      "data": "257 booking (44,5%) berada pada tiga jam tersebut.",
+      "implikasi": "Antrean dan waktu tunggu cenderung naik pada jam itu.",
+      "rekomendasi": "Hindari waktu istirahat petugas pada jam terpadat dan tawarkan jam lain saat konfirmasi."
+    },
+    {
+      "judul": "Antrean konfirmasi perlu ditindaklanjuti",
+      "topik": "Perlu tindakan",
+      "angka": "136",
+      "keterangan": "jadwal mendatang masih menunggu",
+      "batang": [
+        [
+          "Semua mendatang",
+          229
+        ],
+        [
+          "Menunggu",
+          136
+        ],
+        [
+          "Dalam 7 hari",
+          20
+        ]
+      ],
+      "temuan": "Sebagian jadwal mendatang belum dikonfirmasi.",
+      "data": "136 dari 229 jadwal mendatang berstatus menunggu, 20 di antaranya jatuh dalam 7 hari setelah tanggal acuan.",
+      "implikasi": "Jadwal yang belum pasti menyulitkan pengaturan petugas.",
+      "rekomendasi": "Konfirmasi 20 jadwal terdekat lebih dahulu."
+    },
+    {
+      "judul": "Pembatalan tertinggi pada Pet Hotel",
+      "topik": "Pembatalan",
+      "angka": "20%",
+      "keterangan": "booking Pet Hotel dibatalkan",
+      "batang": [
+        [
+          "Pet Hotel",
+          20.0
+        ],
+        [
+          "Semua layanan",
+          8.3
+        ]
+      ],
+      "temuan": "Pet Hotel lebih sering dibatalkan dibanding rata-rata.",
+      "data": "9 dari 45 booking (20%), rata-rata keseluruhan 8,3%.",
+      "implikasi": "Slot yang batal dapat menjadi waktu kosong. Jumlah kasusnya kecil sehingga perlu dipantau sebelum disimpulkan.",
+      "rekomendasi": "Kirim pengingat sehari sebelum jadwal dan catat alasan pembatalan."
+    }
+  ]
+}
